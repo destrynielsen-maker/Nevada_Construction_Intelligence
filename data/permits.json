@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "state": "NV",
-  "generated_at": "2026-12-05T21:30:52+00:00",
+  "generated_at": "2026-12-05T22:41:14+00:00",
   "permits": [
     {
       "key": "NV:LAS VEGAS:P26-01608",
@@ -29,7 +29,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01608%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -58,7 +58,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01607%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -87,7 +87,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01605%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -116,7 +116,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01604%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -145,7 +145,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01603%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -174,7 +174,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01601%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -203,7 +203,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01692%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -232,7 +232,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01641%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -261,7 +261,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01640%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -290,7 +290,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01639%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -319,7 +319,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01638%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -348,7 +348,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01636%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -377,7 +377,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01668%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -406,7 +406,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01667%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -435,7 +435,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01666%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -464,7 +464,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01665%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -493,7 +493,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01664%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -522,7 +522,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01663%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -551,7 +551,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01662%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -580,7 +580,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01661%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -609,7 +609,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01660%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -638,7 +638,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01659%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -667,7 +667,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01658%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -696,7 +696,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01635%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -725,7 +725,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01630%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -754,7 +754,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01594%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -783,7 +783,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01656%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -812,7 +812,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01606%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -841,7 +841,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01602%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -870,7 +870,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01600%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -899,7 +899,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01599%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -928,7 +928,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01598%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -957,7 +957,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01655%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -986,7 +986,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01654%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1015,7 +1015,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01653%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1044,7 +1044,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01652%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1073,7 +1073,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01649%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1102,7 +1102,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01642%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1131,7 +1131,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01637%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1160,7 +1160,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01633%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1189,7 +1189,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01632%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1218,7 +1218,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01631%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1247,7 +1247,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01587%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1276,7 +1276,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01634%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1305,7 +1305,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01624%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1334,7 +1334,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01623%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1363,7 +1363,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01628%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1392,7 +1392,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01627%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1421,7 +1421,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01626%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1450,7 +1450,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01625%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1479,7 +1479,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01573%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1508,7 +1508,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01572%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1537,7 +1537,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01571%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1566,7 +1566,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01570%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1595,7 +1595,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01569%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1624,7 +1624,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01568%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1653,7 +1653,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01567%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1682,7 +1682,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01566%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1711,7 +1711,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01621%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1740,7 +1740,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01589%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1769,7 +1769,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01619%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1798,7 +1798,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01618%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1827,7 +1827,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01617%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1856,7 +1856,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01616%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1885,7 +1885,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01615%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1914,7 +1914,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01614%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1943,7 +1943,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01613%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -1972,7 +1972,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01612%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2001,7 +2001,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01574%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2030,7 +2030,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01611%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2059,7 +2059,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01610%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2088,7 +2088,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01609%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2117,7 +2117,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01597%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2146,7 +2146,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01596%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2175,7 +2175,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01595%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2204,7 +2204,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01593%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2233,7 +2233,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01592%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2262,7 +2262,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01591%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2291,7 +2291,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01590%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2320,7 +2320,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01588%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2349,7 +2349,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-00853%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2378,7 +2378,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-00852%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2407,7 +2407,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-00851%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2436,7 +2436,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-00850%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2465,7 +2465,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-00849%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2494,7 +2494,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01586%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2523,7 +2523,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01585%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2552,7 +2552,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01584%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2581,7 +2581,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01583%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2610,7 +2610,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01582%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2639,7 +2639,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01581%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2668,7 +2668,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01580%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2697,7 +2697,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01579%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2726,7 +2726,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01578%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2755,7 +2755,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01577%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2784,7 +2784,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01576%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2813,7 +2813,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01564%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2842,7 +2842,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01558%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2871,7 +2871,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01542%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2900,7 +2900,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01541%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2929,7 +2929,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01563%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2958,7 +2958,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01562%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -2987,7 +2987,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01575%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3016,7 +3016,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01565%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3045,7 +3045,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01559%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3074,7 +3074,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01557%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3103,7 +3103,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01556%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3132,7 +3132,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01561%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3161,7 +3161,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01553%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3190,7 +3190,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01552%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3219,7 +3219,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01551%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3248,7 +3248,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01550%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3277,7 +3277,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01555%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3306,7 +3306,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01554%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3335,7 +3335,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01549%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3364,7 +3364,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01548%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3393,7 +3393,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01547%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3422,7 +3422,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01546%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3451,7 +3451,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01545%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3480,7 +3480,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01544%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3509,7 +3509,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01543%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3538,7 +3538,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01487%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3567,7 +3567,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01458%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3596,7 +3596,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01457%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3625,7 +3625,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01540%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3654,7 +3654,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01539%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3683,7 +3683,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01538%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3712,7 +3712,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01537%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3741,7 +3741,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01536%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3770,7 +3770,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01535%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3799,7 +3799,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01534%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3828,7 +3828,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01533%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3857,7 +3857,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01532%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3886,7 +3886,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01531%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3915,7 +3915,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01527%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3944,7 +3944,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01526%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -3973,7 +3973,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01504%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4002,7 +4002,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01503%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4031,7 +4031,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01502%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4060,7 +4060,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01501%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4089,7 +4089,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01500%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4118,7 +4118,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01499%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4147,7 +4147,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01498%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4176,7 +4176,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01497%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4205,7 +4205,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01496%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4234,7 +4234,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01495%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4263,7 +4263,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01530%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4292,7 +4292,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01529%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4321,7 +4321,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01528%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4350,7 +4350,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01516%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4379,7 +4379,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01515%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4408,7 +4408,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01514%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4437,7 +4437,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01512%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4466,7 +4466,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01511%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4495,7 +4495,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01509%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4524,7 +4524,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01489%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4553,7 +4553,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01488%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4582,7 +4582,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01525%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4611,7 +4611,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01524%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4640,7 +4640,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01523%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4669,7 +4669,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01522%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4698,7 +4698,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01521%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4727,7 +4727,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01520%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4756,7 +4756,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01519%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4785,7 +4785,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01518%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4814,7 +4814,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01517%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4843,7 +4843,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01513%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4872,7 +4872,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01494%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4901,7 +4901,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01493%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4930,7 +4930,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01492%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4959,7 +4959,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01491%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -4988,7 +4988,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01490%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5017,7 +5017,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01486%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5046,7 +5046,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01485%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5075,7 +5075,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01484%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5104,7 +5104,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01483%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5133,7 +5133,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01472%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5162,7 +5162,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01471%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5191,7 +5191,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01470%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5220,7 +5220,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01461%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5249,7 +5249,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01349%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5278,7 +5278,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01327%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5307,7 +5307,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01326%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5336,7 +5336,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01325%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5365,7 +5365,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01324%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5394,7 +5394,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01482%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5423,7 +5423,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01481%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5452,7 +5452,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01480%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5481,7 +5481,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01479%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5510,7 +5510,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01478%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5539,7 +5539,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01477%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5568,7 +5568,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01476%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5597,7 +5597,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01475%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5626,7 +5626,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01418%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5655,7 +5655,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01410%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5684,7 +5684,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01474%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5713,7 +5713,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01473%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5742,7 +5742,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01469%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5771,7 +5771,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01463%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5800,7 +5800,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01460%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5829,7 +5829,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01459%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5858,7 +5858,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01456%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5887,7 +5887,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01455%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5916,7 +5916,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01454%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5945,7 +5945,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01453%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -5974,7 +5974,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01452%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6003,7 +6003,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01451%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6032,7 +6032,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01438%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6061,7 +6061,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01436%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6090,7 +6090,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01433%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6119,7 +6119,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01413%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6148,7 +6148,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01409%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6177,7 +6177,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01405%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6206,7 +6206,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01441%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6235,7 +6235,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01420%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6264,7 +6264,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01408%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6293,7 +6293,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01407%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6322,7 +6322,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01406%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6351,7 +6351,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01377%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6380,7 +6380,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01342%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6409,7 +6409,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01439%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6438,7 +6438,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01450%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6467,7 +6467,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01448%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6496,7 +6496,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01445%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6525,7 +6525,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01444%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6554,7 +6554,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01443%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6583,7 +6583,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01442%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6612,7 +6612,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01440%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6641,7 +6641,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01432%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6670,7 +6670,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01449%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6699,7 +6699,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01437%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6728,7 +6728,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01435%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6757,7 +6757,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01434%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6786,7 +6786,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01431%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6815,7 +6815,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01430%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6844,7 +6844,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01429%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6873,7 +6873,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01428%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6902,7 +6902,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01427%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6931,7 +6931,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01426%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6960,7 +6960,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01425%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -6989,7 +6989,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01424%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7018,7 +7018,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01423%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7047,7 +7047,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01422%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7076,7 +7076,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01421%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7105,7 +7105,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01419%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7134,7 +7134,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01412%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7163,7 +7163,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01411%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7192,7 +7192,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01404%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7221,7 +7221,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01403%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7250,7 +7250,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01402%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7279,7 +7279,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01387%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7308,7 +7308,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01386%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7337,7 +7337,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01385%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7366,7 +7366,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01384%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7395,7 +7395,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01383%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7424,7 +7424,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01379%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7453,7 +7453,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01378%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7482,7 +7482,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01376%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7511,7 +7511,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01375%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7540,7 +7540,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01374%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7569,7 +7569,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01373%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7598,7 +7598,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01417%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7627,7 +7627,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01416%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7656,7 +7656,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01415%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7685,7 +7685,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01414%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7714,7 +7714,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01343%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7743,7 +7743,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01191%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7772,7 +7772,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01356%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7801,7 +7801,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01316%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7830,7 +7830,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01401%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7859,7 +7859,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01400%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7888,7 +7888,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01399%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7917,7 +7917,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01398%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7946,7 +7946,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01397%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -7975,7 +7975,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01396%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8004,7 +8004,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01395%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8033,7 +8033,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01394%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8062,7 +8062,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01393%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8091,7 +8091,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01392%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8120,7 +8120,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01391%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8149,7 +8149,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01390%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8178,7 +8178,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01389%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8207,7 +8207,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01388%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8236,7 +8236,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01382%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8265,7 +8265,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01381%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8294,7 +8294,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01380%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8323,7 +8323,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01279%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8352,7 +8352,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01278%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     },
     {
@@ -8381,7 +8381,7 @@
       "source_name": "City of Las Vegas Open Data, Building Permits",
       "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0/query?f=pjson&where=APNO+%3D+%27P26-01346%27&outFields=APNO%2CAPTYPE%2CDECLVLTN%2CISSDTTM%2CObjectId%2CPOSTDIR%2CPREDIR%2CSTNAME%2CSTNO%2CSTSUB%2CSUBDIV%2CSUFFIX&returnGeometry=false",
       "first_observed_at": "2026-12-05T21:30:52+00:00",
-      "last_observed_at": "2026-12-05T21:30:52+00:00",
+      "last_observed_at": "2026-12-05T22:41:14+00:00",
       "revisions": []
     }
   ]
