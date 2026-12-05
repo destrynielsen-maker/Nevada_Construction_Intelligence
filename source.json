@@ -35,5 +35,54 @@
   },
   "excluded_ids": [
     "R26-15026"
+  ],
+  "additional_sources": [
+    {
+      "state": "NV",
+      "issuer": "Henderson",
+      "city": "Henderson",
+      "county": "Clark",
+      "attribution": "City of Henderson GIS, Open Development Permits, Residential Permits",
+      "attribution_url": "https://www.cityofhenderson.com/government/departments/geographic-information-systems/interactive-maps",
+      "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1",
+      "adapter": "arcgis",
+      "oid_field": "OBJECTID",
+      "id_field": "CASENUMBER",
+      "date_field": "ISSUEDATE",
+      "date_format": "epoch_ms_utc_date",
+      "date_timezone": "America/Los_Angeles",
+      "where": "CASETYPE = 'BLDG - Dwelling' AND CASEWORKCLASS IN ('SFR - Production', 'SFR - Custom') AND STATUS = 'Active - Issued'",
+      "filter_values": {
+        "CASETYPE": [
+          "BLDG - Dwelling"
+        ],
+        "CASEWORKCLASS": [
+          "SFR - Production",
+          "SFR - Custom"
+        ],
+        "STATUS": [
+          "Active - Issued"
+        ]
+      },
+      "page_size": 100,
+      "classification_fallback": "SINGLE_FAMILY",
+      "fields": {
+        "address": "MAIN_ADDRESS_LINE1",
+        "project_name": "PROJECTNAME",
+        "description": "DESCRIPTION",
+        "permit_type": "CASEWORKCLASS",
+        "source_status": "STATUS"
+      },
+      "scope": "City of Henderson active issued detached single-family production and custom dwelling permits. This rolling open-permit layer can omit closed permits. The explicit issue date is a date-only value encoded at UTC midnight. Additions, model homes, guest houses, attached and townhouse projects, and nonresidential permits are out of scope.",
+      "control": {
+        "id": "BSFD2026408120",
+        "date": "2026-12-03"
+      },
+      "excluded_ids": [
+        "BSFD2026372771",
+        "BSFD2026408839",
+        "BSFD2026404444"
+      ]
+    }
   ]
 }
