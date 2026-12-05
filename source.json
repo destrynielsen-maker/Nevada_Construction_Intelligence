@@ -35,5 +35,47 @@
   },
   "excluded_ids": [
     "R26-15026"
+  ],
+  "additional_sources": [
+    {
+      "state": "NV",
+      "issuer": "Clark County",
+      "county": "Clark",
+      "attribution": "Clark County Building & Fire Prevention, Building Issued Permits - Accela",
+      "attribution_url": "https://www.clarkcountynv.gov/government/departments/building___fire_prevention/citizen-access-portal",
+      "source_url": "https://aca-prod.accela.com/CLARKCO/Cap/CapHome.aspx?module=Building",
+      "adapter": "clark_county",
+      "id_field": "Project Number",
+      "date_field": "Issued Dt",
+      "date_format": "%m/%d/%Y",
+      "date_timezone": "America/Los_Angeles",
+      "window_days": 30,
+      "classification_field": "Permit Type",
+      "classification_by_value": {
+        "Residential Building New": "SINGLE_FAMILY",
+        "Residential Building New SFR Tract Home": "SINGLE_FAMILY",
+        "Commercial Building New": "COMMERCIAL"
+      },
+      "fields": {
+        "address": "Full Address",
+        "description": "Description",
+        "permit_type": "Permit Type",
+        "contractor": "Contractor",
+        "valuation": "Permit Value",
+        "units": "Units"
+      },
+      "scope": "Clark County Building and Fire Prevention-issued principal new tract, townhouse, custom single-family and explicitly described principal commercial buildings, using the report's official Pacific civil issue date. The county is the issuer even where a mailing address says Las Vegas. Additions, trade and ancillary work, ambiguous commercial scope and municipalities' separate permit issuances are outside this configuration. This refresh searches the most recent 30 days and retains earlier verified records.",
+      "control": {
+        "id": "BD26-03933",
+        "date": "2026-12-04"
+      },
+      "excluded_ids": [
+        "BD23-10798",
+        "BD26-40952",
+        "BD26-08955",
+        "BD26-13804",
+        "BD26-41719"
+      ]
+    }
   ]
 }
