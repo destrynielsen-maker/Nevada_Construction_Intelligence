@@ -1,6 +1,8 @@
 # Nevada Construction Intelligence
 
-The first collector covers Las Vegas. City of Las Vegas production tract single-family permits with an explicit issue date. City GIS snapshots can repeat a permit ID. Conflicting current-status observations are left out; issuance uses the official issue date. Jobsite addresses use the street fields. Custom homes, nonresidential permits and trade-only work are outside this configuration.
+The Las Vegas collector covers production tract single-family permits with an explicit issue date. City GIS snapshots can repeat a permit ID. Conflicting current-status observations are left out; issuance uses the official issue date. Jobsite addresses use the street fields. Custom homes, nonresidential permits and trade-only work are outside this configuration.
+
+Henderson coverage uses the city's [Open Development Permits residential layer](https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1). It includes active issued detached single-family production and custom permits. The layer can omit closed permits. Issue dates are stored as date-only values at UTC midnight. The City of Henderson is a separate issuer from the City of Las Vegas and Clark County.
 
 - [Dashboard](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/data/permits.json)

@@ -21,6 +21,7 @@
   th, td { border-bottom: 1px solid #dce4df; padding: .55rem; text-align: left; vertical-align: top; }
   th { background: #ecf3ef; }
   .nowrap { white-space: nowrap; }
+  #health, #scope { white-space: pre-line; }
 </style>
 </head>
 <body>
@@ -46,7 +47,7 @@
     </div>
     <div class="scroll">
       <table>
-        <thead><tr><th>Permit</th><th>Issue date</th><th>Project or address</th><th>Permit type</th></tr></thead>
+        <thead><tr><th>Permit</th><th>Issue date</th><th>Project or address</th><th>Permit type</th><th id="issuer" hidden>Issuer</th></tr></thead>
         <tbody id="records"></tbody>
       </table>
     </div>
@@ -55,6 +56,7 @@
 <script>
 const element = id => document.getElementById(id);
 let permits = [];
+let showIssuer = false;
 const loadJSON = async (url) => {
   const response = await fetch(url);
   if (!response.ok) throw new Error(response.status);
@@ -66,7 +68,7 @@ function showRecords() {
   const start = element("start").value;
   const end = element("end").value;
   const matches = permits.filter(row => {
-    const text = [row.permit_number, row.project_name, row.address].join(" ").toLowerCase();
+    const text = [row.permit_number, row.project_name, row.address, row.issuer].join(" ").toLowerCase();
     return text.includes(term) && (!start || row.issue_date >= start) && (!end || row.issue_date <= end);
   });
   element("count").textContent = matches.length.toLocaleString() + " permits";
@@ -78,6 +80,7 @@ function showRecords() {
       [record.project_name, record.address].filter(Boolean).join(" · "),
       record.permit_type
     ];
+    if (showIssuer) cells.push(record.issuer);
     for (const [index, value] of cells.entries()) {
       const cell = document.createElement("td");
       const safeLink = index === 0 && /^https?:\/\//i.test(record.source_url || "");
@@ -100,18 +103,23 @@ function showRecords() {
 for (const field of ["search", "start", "end"]) element(field).addEventListener("input", showRecords);
 Promise.all([loadJSON("data/permits.json"), loadJSON("data/sources.json")])
   .then(([data, status]) => {
-    const source = status.source_health[0];
+    const sources = status.source_health;
+    showIssuer = sources.length > 1;
+    element("issuer").hidden = !showIssuer;
     permits = data.permits;
-    const title = source.issuer + " issued building permits";
+    const title = (showIssuer ? data.state : sources[0].issuer) + " issued building permits";
     document.title = title;
     element("title").textContent = title;
-    element("health").textContent = [
+    element("health").textContent = sources.map(source => [
+      ...(showIssuer ? [source.issuer] : []),
       source.status === "failed" ? "Latest collection failed" : "Latest collection succeeded",
       "Attempt " + (source.last_attempt_at || "unavailable"),
       "Last success " + (source.last_successful_refresh || "unavailable"),
       "Latest verified issue date " + (source.latest_official_record_date || "unavailable")
-    ].join(" · ");
-    element("scope").textContent = source.limitation;
+    ].join(" · ")).join("\n");
+    element("scope").textContent = sources.map(source =>
+      (showIssuer ? source.issuer + " · " : "") + source.limitation
+    ).join("\n");
     showRecords();
   })
   .catch(() => { element("health").textContent = "The permit data could not be loaded."; });

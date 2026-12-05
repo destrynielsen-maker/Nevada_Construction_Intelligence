@@ -112,6 +112,11 @@ def official_date(value, config, civil_timezone):
     date_format = config.get("date_format", "iso")
     if date_format == "epoch_ms":
         return datetime.fromtimestamp(int(value) / 1000, civil_timezone).date()
+    if date_format == "epoch_ms_utc_date":
+        encoded = int(value)
+        if encoded % 86_400_000:
+            raise ValueError("Official date-only value is not encoded at UTC midnight")
+        return datetime.fromtimestamp(encoded / 1000, timezone.utc).date()
     if date_format == "iso":
         return date.fromisoformat(str(value).strip()[:10])
     return datetime.strptime(str(value).strip(), date_format).date()
@@ -165,6 +170,9 @@ def read_arcgis(config, start, end):
         page = [feature["attributes"] for feature in result["features"]]
         if len(page) != min(limit, count - offset):
             raise RuntimeError(f"ArcGIS page at offset {offset} has unexpected length")
+        filters = config.get("filter_values", {})
+        if any(row[field] not in allowed for row in page for field, allowed in filters.items()):
+            raise RuntimeError("ArcGIS returned a row outside the configured source scope")
         records.extend(page)
     oids = [row[oid_field] for row in records]
     if len(set(oids)) != count or any(oid is None for oid in oids):
@@ -374,54 +382,87 @@ def write_feeds(folder, config, rows, source):
 
 
 def publish(public, data, config, rows, health):
+    attempted = health[0]["last_attempt_at"]
     snapshot = {
         "schema_version": 1,
         "state": config["state"],
-        "generated_at": health["last_attempt_at"],
+        "generated_at": attempted,
         "permits": rows,
     }
     health_snapshot = {
         "schema_version": 1,
-        "generated_at": health["last_attempt_at"],
-        "sources": [health],
-        "source_health": [health],
+        "generated_at": attempted,
+        "sources": health,
+        "source_health": health,
     }
     dump_json(data / "permits.json", snapshot)
-    dump_json(data / "source-health.json", health)
+    dump_json(data / "source-health.json", health[0] if len(health) == 1 else health_snapshot)
     dump_json(public / "data" / "permits.json", snapshot)
     dump_json(public / "data" / "sources.json", health_snapshot)
     write_csv(public / "data" / "permits.csv", PERMIT_FIELDS, rows)
-    write_csv(public / "data" / "source-health.csv", HEALTH_FIELDS, [health])
-    write_csv_reader(public / "data" / "permits.csv", f"{config['issuer']} issued building permits")
-    write_csv_reader(public / "data" / "source-health.csv", f"{config['issuer']} source health")
-    write_feeds(public / "feeds", config, rows, health["source_url"])
+    write_csv(public / "data" / "source-health.csv", HEALTH_FIELDS, health)
+    area = config["issuer"] if len(health) == 1 else config["state"]
+    write_csv_reader(public / "data" / "permits.csv", f"{area} issued building permits")
+    write_csv_reader(public / "data" / "source-health.csv", f"{area} source health")
+    feed_config = {
+        **config,
+        "scope": " ".join(source["scope"] for source in configured_sources(config)),
+    }
+    write_feeds(public / "feeds", feed_config, rows, health[0]["source_url"])
     dashboard = Path(__file__).with_name("dashboard.html")
     write_text(public / "index.html", dashboard.read_text(encoding="utf-8"))
 
 
+def configured_sources(config):
+    sources = [config, *config.get("additional_sources", [])]
+    names = set()
+    for source in sources:
+        issuer = source["issuer"].strip().casefold()
+        if not issuer or issuer in names or source["state"] != config["state"]:
+            raise ValueError("Source issuers must be unique within the configured state")
+        names.add(issuer)
+    return sources
+
+
+def previous_sources(saved):
+    rows = saved["sources"] if "sources" in saved else [saved] if saved.get("issuer") else []
+    return {row["issuer"]: row for row in rows}
+
+
 def run(config, data, public, as_of=None, acceptance=False, timestamp=None):
     now = timestamp or datetime.now(timezone.utc)
-    civil_timezone = source_timezone(config)
-    end = as_of or now.astimezone(civil_timezone).date()
-    start = end - timedelta(days=config.get("window_days", 90) - 1)
     attempted = now.isoformat(timespec="seconds")
-    saved = load_json(data / "permits.json", {"permits": []})
-    retained = {row["key"]: row for row in saved["permits"]}
-    previous_health = load_json(data / "source-health.json", {})
-    error = None
-    try:
-        collected = pull(config, start, end, civil_timezone)
-        check_controls(config, collected, start, end)
-    except (OSError, KeyError, ValueError, RuntimeError, csv.Error) as failure:
-        if acceptance or not (data / "permits.json").is_file():
-            raise RuntimeError(f"Official collection failed: {failure}") from failure
-        collected = {}
-        error = str(failure)
-    history = merge_history(retained, collected, attempted)
+    history_path = data / "permits.json"
+    saved = load_json(history_path, {"permits": []})
+    history = {row["key"]: row for row in saved["permits"]}
+    previous_health = previous_sources(load_json(data / "source-health.json", {}))
+    source_health = []
+    for source in configured_sources(config):
+        issuer = source["issuer"]
+        civil_timezone = source_timezone(source)
+        end = as_of or now.astimezone(civil_timezone).date()
+        start = end - timedelta(days=source.get("window_days", 90) - 1)
+        retained = {key: row for key, row in history.items() if row["issuer"] == issuer}
+        error = None
+        try:
+            collected = pull(source, start, end, civil_timezone)
+            check_controls(source, collected, start, end)
+        except (OSError, KeyError, ValueError, RuntimeError, csv.Error) as failure:
+            if acceptance or not history_path.is_file():
+                raise RuntimeError(f"Official collection failed for {issuer}: {failure}") from failure
+            collected = {}
+            error = str(failure)
+        issuer_history = merge_history(retained, collected, attempted)
+        history.update(issuer_history)
+        source_health.append(make_health(
+            source, previous_health.get(issuer, {}), issuer_history, collected,
+            start, end, attempted, error,
+        ))
     rows = sorted(history.values(), key=lambda item: (item["issue_date"], item["key"]), reverse=True)
-    health = make_health(config, previous_health, history, collected, start, end, attempted, error)
-    publish(public, data, config, rows, health)
-    return health
+    publish(public, data, config, rows, source_health)
+    if len(source_health) == 1:
+        return source_health[0]
+    return {"state": config["state"], "sources": source_health}
 
 
 def main():
