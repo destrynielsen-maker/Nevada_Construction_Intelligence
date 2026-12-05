@@ -1,0 +1,39 @@
+{
+  "state": "NV",
+  "issuer": "Las Vegas",
+  "city": "Las Vegas",
+  "county": "Clark",
+  "attribution": "City of Las Vegas Open Data, Building Permits",
+  "attribution_url": "https://www.arcgis.com/home/item.html?id=9f2697a560194be6bc14963405b72656",
+  "source_url": "https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/OpenData_Building_Permits_/FeatureServer/0",
+  "adapter": "arcgis",
+  "oid_field": "ObjectId",
+  "id_field": "APNO",
+  "date_field": "ISSDTTM",
+  "date_format": "epoch_ms",
+  "date_timezone": "UTC",
+  "where": "APTYPE='SFDTract' AND WORKTYPE='ProdHome'",
+  "page_size": 500,
+  "classification_fallback": "SINGLE_FAMILY",
+  "address_parts": [
+    "STNO",
+    "PREDIR",
+    "STNAME",
+    "SUFFIX",
+    "POSTDIR",
+    "STSUB"
+  ],
+  "fields": {
+    "description": "SUBDIV",
+    "permit_type": "APTYPE",
+    "valuation": "DECLVLTN"
+  },
+  "scope": "City of Las Vegas production tract single-family permits with an explicit issue date. City GIS snapshots can repeat a permit ID. Conflicting current-status observations are left out; issuance uses the official issue date. Jobsite addresses use the street fields. Custom homes, nonresidential permits and trade-only work are outside this configuration.",
+  "control": {
+    "id": "P26-01603",
+    "date": "2026-11-27"
+  },
+  "excluded_ids": [
+    "R26-15026"
+  ]
+}
