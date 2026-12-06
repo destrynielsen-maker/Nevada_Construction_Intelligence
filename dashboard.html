@@ -3,126 +3,127 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Issued building permits</title>
+<title>Nevada issued building permits</title>
+<script src="assets/permit-appearance-v1.js"></script>
 <style>
   * { box-sizing: border-box; }
-  body { margin: 0; color: #192b33; background: #f4f6f4; font: 16px/1.5 system-ui, sans-serif; }
-  main { max-width: 75rem; padding: 2.5rem 1.25rem; margin: auto; }
-  h1 { font-size: clamp(1.65rem, 4vw, 3rem); line-height: 1.1; margin: 0 0 1rem; }
+  body { margin: 0; color: var(--text); background: var(--page); font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 85rem; padding: 1.5rem clamp(.75rem, 3vw, 2.25rem); margin: auto; }
+  h1 { font-size: clamp(1.65rem, 4vw, 3rem); line-height: 1.1; margin: .75rem 0; }
+  h2 { font-size: 1.2rem; margin: .25rem 0 .6rem; }
   p { margin: .5rem 0; }
-  a { color: #075751; }
-  nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: 1.25rem 0; }
-  .pane { border: 1px solid #c5d0cb; border-radius: .5rem; background: #fff; padding: 1rem; }
-  .line { display: flex; flex-wrap: wrap; align-items: end; gap: .7rem; margin: 1rem 0; }
-  label { display: grid; gap: .2rem; }
-  input { min-height: 2.1rem; padding: .3rem .4rem; font: inherit; }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: .75rem 0; }
+  .permit-heading { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: .25rem 1rem; }
+  .permit-heading .appearance-control { margin: .25rem 0; }
+  .pane { border: 1px solid var(--line); border-radius: .5rem; background: var(--panel); padding: 1rem; margin: 1rem 0; }
+  .filters.permit-toolbar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); align-items: end; gap: .7rem; }
+  .filters label { display: grid; gap: .2rem; min-width: 0; }
+  .filters input, .filters select { width: 100%; min-width: 0; }
+  .filter-summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin: .75rem 0; }
+  .record-context { color: var(--muted); }
+  .source-status { margin: .4rem 0 .7rem; }
+  .source-status summary { cursor: pointer; }
+  .source-status dl { display: grid; grid-template-columns: minmax(7rem, max-content) minmax(0, 1fr); gap: .25rem .7rem; margin: .5rem 0; }
+  .source-status dd { margin: 0; overflow-wrap: anywhere; }
   .scroll { overflow-x: auto; }
-  table { border-collapse: collapse; width: 100%; min-width: 36rem; }
-  th, td { border-bottom: 1px solid #dce4df; padding: .55rem; text-align: left; vertical-align: top; }
-  th { background: #ecf3ef; }
-  .nowrap { white-space: nowrap; }
-  #health, #scope { white-space: pre-line; }
+  .permit-results :is(th, td) { padding: .5rem; border-block-end: 1px solid var(--line); }
+  .permit-results td { vertical-align: top; }
+  .permit-results a { display: inline-flex; align-items: center; min-height: 44px; }
+  .permit-results strong { display: inline-block; padding-block: .4rem; }
+  @media (max-width: 46rem) {
+    .filters.permit-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .filters label:first-child { grid-column: 1 / -1; }
+    .permit-results td { padding: .2rem 0; border: 0; }
+    .permit-results strong { padding-block: 0; }
+  }
 </style>
+<link rel="stylesheet" href="assets/permit-ui-v1.css">
+<script defer src="assets/permit-ui-v1.js"></script>
+<script defer src="assets/issued-dashboard-v1.js"></script>
 </head>
 <body>
 <main>
-  <h1 id="title">Issued building permits</h1>
-  <div class="pane" aria-live="polite">
-    <p id="health">Loading source health…</p>
-    <p id="scope"></p>
-  </div>
-  <nav aria-label="Data downloads">
+  <header class="permit-heading">
+    <div>
+      <h1>Nevada issued building permits</h1>
+      <p>Building permits with verified official issue dates.</p>
+    </div>
+    <div class="appearance-control">
+      <label for="appearance">Appearance</label>
+      <select id="appearance">
+        <option value="light">Soft Light</option>
+        <option value="dark">Slate Dark</option>
+        <option value="system">Use System</option>
+      </select>
+    </div>
+  </header>
+  <nav aria-label="Data and coverage">
+    <a href="#coverage">Issuer coverage and source health</a>
     <a href="data/permits.json">Permits JSON</a>
     <a href="data/permits.csv">Permits CSV</a>
-    <a href="data/source-health.csv">Source health CSV</a>
-    <a href="data/sources.json">Source health JSON</a>
-    <a href="feeds/new-construction.xml">RSS</a>
+    <a href="data/permits.csv.html">Readable CSV</a>
+    <a href="#subscriptions">RSS feeds</a>
   </nav>
-  <div class="pane">
-    <div class="line">
-      <label>Find a permit <input id="search" type="search" placeholder="Number, project, or address"></label>
+  <section class="pane" aria-label="Find issued permits">
+    <div class="filters permit-toolbar">
+      <label>Find a permit <input id="search" type="search" placeholder="Number, project, address, or named firm"></label>
+      <label>Issuer <select id="issuer"><option value="">All issuers</option></select></label>
+      <label>Permit type <select id="type"><option value="">All types</option></select></label>
+      <label>Issue period <select id="period">
+        <option value="">All dates</option>
+        <option value="7">Past 7 days</option>
+        <option value="30">Past 30 days</option>
+        <option value="90">Past 90 days</option>
+        <option value="custom">Custom dates</option>
+      </select></label>
+      <label>Sort results <select id="sort">
+        <option value="newest">Newest issue first</option>
+        <option value="oldest">Oldest issue first</option>
+        <option value="permit">Permit number</option>
+        <option value="issuer">Issuer</option>
+      </select></label>
       <label>Issued on or after <input id="start" type="date"></label>
       <label>Issued on or before <input id="end" type="date"></label>
-      <p id="count" aria-live="polite"></p>
+    </div>
+    <div class="filter-summary permit-toolbar">
+      <div>
+        <p id="count" role="status">Loading permits…</p>
+        <p id="window" class="record-context"></p>
+      </div>
+      <button id="export" type="button" disabled>Export filtered CSV</button>
     </div>
     <div class="scroll">
-      <table>
-        <thead><tr><th>Permit</th><th>Issue date</th><th>Project or address</th><th>Permit type</th><th id="issuer" hidden>Issuer</th></tr></thead>
+      <table class="permit-results">
+        <thead><tr><th scope="col">Project or address</th><th scope="col">Issuer</th><th scope="col">Permit</th><th scope="col">Issued</th><th scope="col">Permit type</th><th scope="col">Official evidence</th></tr></thead>
         <tbody id="records"></tbody>
       </table>
     </div>
-  </div>
+    <nav class="permit-pager" aria-label="Result pages" id="pager" hidden>
+      <button id="previous" type="button">Previous</button>
+      <span id="position" aria-live="polite"></span>
+      <button id="next" type="button">Next</button>
+    </nav>
+  </section>
+  <section class="pane permit-health" aria-labelledby="coverage">
+    <h2 id="coverage">Issuer coverage and source health</h2>
+    <p id="health" role="status">Loading source health…</p>
+    <div id="sources"></div>
+    <nav aria-label="Source health downloads">
+      <a href="data/source-health.csv">Source health CSV</a>
+      <a href="data/sources.json">Source health JSON</a>
+      <a href="data/source-health.csv.html">Readable source health CSV</a>
+    </nav>
+  </section>
+  <section aria-labelledby="subscriptions">
+    <h2 id="subscriptions">RSS subscriptions</h2>
+    <nav aria-label="RSS subscriptions">
+      <a href="feeds/new-construction.xml">New construction</a>
+      <a href="feeds/single-family.xml">Single-family</a>
+      <a href="feeds/multifamily.xml">Multifamily</a>
+      <a href="feeds/commercial.xml">Commercial</a>
+      <a href="feeds/top-opportunities.xml">Top opportunities</a>
+    </nav>
+  </section>
 </main>
-<script>
-const element = id => document.getElementById(id);
-let permits = [];
-let showIssuer = false;
-const loadJSON = async (url) => {
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(response.status);
-  return response.json();
-};
-
-function showRecords() {
-  const term = element("search").value.trim().toLowerCase();
-  const start = element("start").value;
-  const end = element("end").value;
-  const matches = permits.filter(row => {
-    const text = [row.permit_number, row.project_name, row.address, row.issuer].join(" ").toLowerCase();
-    return text.includes(term) && (!start || row.issue_date >= start) && (!end || row.issue_date <= end);
-  });
-  element("count").textContent = matches.length.toLocaleString() + " permits";
-  const fragment = document.createDocumentFragment();
-  for (const record of matches) {
-    const row = document.createElement("tr");
-    const cells = [
-      record.permit_number, record.issue_date,
-      [record.project_name, record.address].filter(Boolean).join(" · "),
-      record.permit_type
-    ];
-    if (showIssuer) cells.push(record.issuer);
-    for (const [index, value] of cells.entries()) {
-      const cell = document.createElement("td");
-      const safeLink = index === 0 && /^https?:\/\//i.test(record.source_url || "");
-      if (safeLink) {
-        const link = document.createElement("a");
-        link.href = record.source_url;
-        link.textContent = value;
-        cell.append(link);
-      } else {
-        cell.textContent = value || "";
-      }
-      if (index === 1) cell.className = "nowrap";
-      row.append(cell);
-    }
-    fragment.append(row);
-  }
-  element("records").replaceChildren(fragment);
-}
-
-for (const field of ["search", "start", "end"]) element(field).addEventListener("input", showRecords);
-Promise.all([loadJSON("data/permits.json"), loadJSON("data/sources.json")])
-  .then(([data, status]) => {
-    const sources = status.source_health;
-    showIssuer = sources.length > 1;
-    element("issuer").hidden = !showIssuer;
-    permits = data.permits;
-    const title = (showIssuer ? data.state : sources[0].issuer) + " issued building permits";
-    document.title = title;
-    element("title").textContent = title;
-    element("health").textContent = sources.map(source => [
-      ...(showIssuer ? [source.issuer] : []),
-      source.status === "failed" ? "Latest collection failed" : "Latest collection succeeded",
-      "Attempt " + (source.last_attempt_at || "unavailable"),
-      "Last success " + (source.last_successful_refresh || "unavailable"),
-      "Latest verified issue date " + (source.latest_official_record_date || "unavailable")
-    ].join(" · ")).join("\n");
-    element("scope").textContent = sources.map(source =>
-      (showIssuer ? source.issuer + " · " : "") + source.limitation
-    ).join("\n");
-    showRecords();
-  })
-  .catch(() => { element("health").textContent = "The permit data could not be loaded."; });
-</script>
 </body>
 </html>

@@ -1,0 +1,181 @@
+:root {
+  color-scheme: light;
+  --page: #f1f5f9;
+  --panel: #fff;
+  --alternate: #f8fafc;
+  --text: #172033;
+  --muted: #475569;
+  --link: #1d4ed8;
+  --line: #cbd5e1;
+  --control-edge: #64748b;
+  --hover: #e8eff9;
+  --selected: #dbeafe;
+  --badge: #e2e8f0;
+  --success: #166534;
+  --error: #991b1b;
+  --stale-text: #854d0e;
+  --stale-bg: #fef3c7;
+  --stage-review-text: #5b21b6;
+  --stage-review-bg: #ede9fe;
+  --stage-issued-text: #14532d;
+  --stage-issued-bg: #dcfce7;
+  background: var(--page);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root[data-appearance="dark"] {
+  color-scheme: dark;
+  --page: #111827;
+  --panel: #1f2937;
+  --alternate: #172130;
+  --text: #f3f4f6;
+  --muted: #cbd5e1;
+  --link: #93c5fd;
+  --line: #475569;
+  --control-edge: #94a3b8;
+  --hover: #29384d;
+  --selected: #2d4667;
+  --badge: #334155;
+  --success: #86efac;
+  --error: #fca5a5;
+  --stale-text: #fcd34d;
+  --stale-bg: #412e1f;
+  --stage-review-text: #ddd6fe;
+  --stage-review-bg: #35284d;
+  --stage-issued-text: #a7f3d0;
+  --stage-issued-bg: #13382f;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { background: var(--page); color: var(--text); }
+[hidden] { display: none !important; }
+a { color: var(--link); text-underline-offset: .16em; overflow-wrap: anywhere; }
+a:hover { text-decoration-thickness: .13em; }
+::selection { color: var(--text); background: var(--selected); }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+
+:where(.appearance-control, .permit-toolbar, .permit-pager, .permit-mobile-sort, .permit-results, .permit-detail)
+  :is(input, select, button) {
+  min-height: 44px;
+  min-width: 0;
+  max-width: 100%;
+  padding: .45rem .625rem;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--control-edge);
+  border-radius: 8px;
+  font: inherit;
+}
+:where(.appearance-control, .permit-toolbar, .permit-pager, .permit-mobile-sort, .permit-results, .permit-detail)
+  :is(button, select):not(:disabled):hover { background: var(--hover); }
+:where(.appearance-control, .permit-toolbar, .permit-pager, .permit-mobile-sort, .permit-results, .permit-detail)
+  :is(button, select):disabled {
+  color: var(--muted);
+  background: var(--alternate);
+  border-color: var(--line);
+  opacity: 1;
+}
+input::placeholder { color: var(--muted); opacity: 1; }
+.appearance-control { display: grid; gap: .25rem; min-width: min(11rem, 100%); }
+.appearance-control label { font-weight: 600; }
+
+.permit-toolbar, .permit-pager, .permit-mobile-sort {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: .5rem .75rem;
+}
+.permit-toolbar > *, .permit-mobile-sort > * { min-width: 0; }
+.permit-toolbar label { display: grid; gap: .25rem; }
+.permit-pager { margin-block: .625rem; align-items: center; }
+.permit-pager button { cursor: pointer; }
+.permit-pager button:disabled { cursor: default; }
+.permit-mobile-sort { display: none; margin-block: .625rem; }
+.permit-health { color: var(--text); overflow-wrap: anywhere; }
+.permit-results { width: 100%; border-collapse: collapse; color: var(--text); }
+.permit-results :is(th, td) { text-align: start; white-space: normal; overflow-wrap: anywhere; }
+.permit-results thead { color: var(--muted); }
+.permit-results tbody tr:nth-child(even) { background: var(--alternate); }
+.permit-results th[aria-sort] { color: var(--text); }
+.permit-results th[aria-sort] button { color: var(--text); background: var(--selected); }
+
+.permit-detail {
+  width: min(42rem, calc(100% - 1.5rem));
+  max-width: 100%;
+  max-height: calc(100% - 1.5rem);
+  padding: clamp(.875rem, 4vw, 1.5rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--control-edge);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--text);
+  line-height: 1.5;
+}
+.permit-detail::backdrop { background: rgb(15 23 42 / 65%); }
+.permit-detail-heading { display: flex; justify-content: space-between; align-items: start; gap: .75rem; }
+.permit-detail h2, .permit-detail h3 { margin: 0; overflow-wrap: anywhere; }
+.permit-detail h2 { font-size: clamp(1.25rem, 5vw, 1.625rem); }
+.permit-detail h3 { font-size: 1rem; }
+.permit-detail-heading button { flex: none; cursor: pointer; }
+.permit-detail-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .625rem 1rem;
+  margin: 1rem 0;
+}
+.permit-detail-facts dt { color: var(--muted); font-weight: 600; }
+.permit-detail-facts dd { margin: 0; overflow-wrap: anywhere; }
+.permit-detail-list { padding-inline-start: 1.25rem; }
+.permit-detail-list li { overflow-wrap: anywhere; }
+.permit-detail-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-block-start: 1rem; }
+.permit-detail-links a { display: inline-flex; align-items: center; min-height: 44px; }
+
+@media (max-width: 46rem) {
+  .permit-mobile-sort { display: flex; align-items: center; }
+  .permit-mobile-sort select { flex: 1 1 8rem; }
+  .permit-results { display: block; }
+  .permit-results thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .permit-results thead button { visibility: hidden; }
+  .permit-results :is(tbody, tbody tr) { display: block; }
+  .permit-results tbody tr {
+    margin-block: .5rem;
+    padding: .375rem .625rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+  .permit-results td {
+    display: flex;
+    position: static;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .125rem .5rem;
+    padding: .375rem 0;
+    border: 0;
+  }
+  .permit-results td[data-label]::before {
+    content: attr(data-label);
+    flex: 0 1 35%;
+    min-width: min(6rem, 100%);
+    font-weight: 600;
+  }
+  .permit-results td > * { flex: 1 1 10rem; min-width: min(10rem, 100%); }
+  .permit-results td:not([data-label]) { display: block; }
+}
+
+@media (max-width: 35rem) {
+  .permit-toolbar > label { flex: 1 1 100%; }
+  .permit-toolbar label :is(input, select) { width: 100%; }
+}
+
+@media (forced-colors: active) {
+  :focus-visible { outline-color: Highlight; }
+  .permit-results th[aria-sort] { outline: 2px solid Highlight; }
+}

@@ -137,6 +137,11 @@ class FirstSourceTests(unittest.TestCase):
             self.assertEqual(data_json[0]["project_name"], "=Corrected")
             self.assertEqual(data_csv[0]["project_name"], "'=Corrected")
             self.assertEqual([item.text for item in rss.findall("./channel/item/guid")], [key])
+            dashboard = (public / "index.html").read_text(encoding="utf-8")
+            for name in ("permit-appearance-v1.js", "permit-ui-v1.css", "permit-ui-v1.js", "issued-dashboard-v1.js"):
+                self.assertIn(f"assets/{name}", dashboard)
+                source = Path(collect.__file__).with_name("dashboard-assets") / name
+                self.assertEqual((public / "assets" / name).read_text(encoding="utf-8"), source.read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

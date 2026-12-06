@@ -411,6 +411,11 @@ def publish(public, data, config, rows, health):
     write_feeds(public / "feeds", feed_config, rows, health[0]["source_url"])
     dashboard = Path(__file__).with_name("dashboard.html")
     write_text(public / "index.html", dashboard.read_text(encoding="utf-8"))
+    assets = dashboard.with_name("dashboard-assets")
+    for name in (
+        "permit-appearance-v1.js", "permit-ui-v1.css", "permit-ui-v1.js", "issued-dashboard-v1.js",
+    ):
+        write_text(public / "assets" / name, (assets / name).read_text(encoding="utf-8"))
 
 
 def configured_sources(config):
