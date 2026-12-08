@@ -45,6 +45,9 @@
         /\.pdf$/i.test(url.pathname) && /^#page=[1-9]\d*$/.test(url.hash)) return url.href;
     if (record.issuer === 'Boulder City' && url?.origin === 'https://www.bcnv.org' &&
         url.pathname === '/Archive.aspx' && /^\?ADID=\d+$/.test(url.search) && !url.hash) return url.href;
+    if (record.issuer === 'Lyon County' && url?.origin === 'https://www.lyon-county.org' &&
+        /^\/DocumentCenter\/View\/[1-9]\d*(?:\/[^/]+)?$/.test(url.pathname) &&
+        /^#page=[1-9]\d*$/.test(url.hash) && !url.search) return url.href;
     // The GIS issuers use an official ArcGIS query for the exact permit number.
     const clause = url?.searchParams.get('where');
     return clause?.includes("'" + record.permit_number.replaceAll("'", "''") + "'") ? url.href : null;
@@ -168,7 +171,7 @@
         ['Latest official issue', source.latest_official_record_date], ['Freshness', source.freshness],
         ['Last attempt', source.last_attempt_at], ['Last success', source.last_successful_refresh],
         ['Retained records', source.retained_count],
-        ...(source.issuer === 'Boulder City' ? [
+        ...(['Boulder City', 'Lyon County'].includes(source.issuer) ? [
           ['First day covered', source.coverage_start], ['Last day covered', source.coverage_end],
         ] : []),
         ['Coverage', source.limitation]

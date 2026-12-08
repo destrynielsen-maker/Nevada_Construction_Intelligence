@@ -17,6 +17,7 @@ from zoneinfo import ZoneInfo
 
 from boulder_reports import read_boulder_reports
 from elko_reports import read_elko_reports
+from lyon_reports import read_lyon_reports
 
 
 USER_AGENT = "Construction Intelligence public building permit collector"
@@ -455,6 +456,7 @@ def run(config, data, public, as_of=None, acceptance=False, timestamp=None):
         error = None
         monthly_reader = {
             "elko_monthly_pdf": read_elko_reports, "boulder_monthly_xlsx": read_boulder_reports,
+            "lyon_monthly_pdf": read_lyon_reports,
         }.get(source["adapter"])
         report_counts = None
         try:

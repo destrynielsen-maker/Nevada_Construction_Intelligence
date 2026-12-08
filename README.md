@@ -8,6 +8,8 @@ Elko County coverage uses the four latest consecutive complete months in the cou
 
 Boulder City coverage uses the two latest consecutive reports from the city's [monthly permit archive](https://www.bcnv.org/Archive.aspx?AMID=37). The collector reconciles each report's printed total and selects new detached homes and multifamily buildings with both an issued status and an explicit Date Issued. Each permit links to the official workbook. Source health shows the archive's coverage dates and the date of the latest verified issuance.
 
+Lyon County covers explicit new detached construction and production repeat permits from the county's two latest consecutive [monthly issued registers](https://www.lyon-county.org/639/Building-Permit-Summary). It checks every numbered row and links each published permit to the exact report page. The county reports omit a grand total and some work types are clipped, so the collector leaves unclassified work outside the issued feed. County records remain separate from independent city issuers.
+
 - [Dashboard](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/data/permits.json)
 - [Permit CSV](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/data/permits.csv)

@@ -54,6 +54,25 @@ jobs:
           assert collect() == collect()
           print("Verified and replayed 72 + 74 official rows, 30 qualifying issue IDs and dates")
           PY
+      - name: Reconcile Lyon County October and November issued reports
+        run: |
+          python - <<'PY'
+          from datetime import date
+          from pathlib import Path
+          from time import sleep
+          from collect import check_controls, configured_sources, load_json, pull, request, source_timezone
+          from lyon_reports import read_lyon_reports
+
+          config = next(source for source in configured_sources(load_json(Path("source.json"), {}))
+                        if source["issuer"] == "Lyon County")
+          rows, start, end, counts = read_lyon_reports(config, date(2026, 12, 1), request)
+          assert counts == {"2026-10": 80, "2026-11": 65}, counts
+          accepted = pull(config, start, end, source_timezone(config), records=rows)
+          assert len(accepted) == 31
+          check_controls(config, accepted, start, end)
+          print("Reconciled 80 October and 65 November rows and all 31 verified Lyon County issue dates")
+          sleep(10)
+          PY
       - name: Verify official control and reconcile output
         run: python collect.py --acceptance --data "$RUNNER_TEMP/permit-data" --public "$RUNNER_TEMP/permit-public"
 
