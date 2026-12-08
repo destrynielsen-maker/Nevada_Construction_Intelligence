@@ -4,6 +4,8 @@ The Las Vegas collector covers production tract single-family permits with an ex
 
 Henderson coverage uses the city's [Open Development Permits residential layer](https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1). It includes active issued detached single-family production and custom permits. The layer can omit closed permits. Issue dates are stored as date-only values at UTC midnight. The City of Henderson is a separate issuer from the City of Las Vegas and Clark County.
 
+Elko County coverage uses the four latest consecutive complete months in the county's [Building & Safety archive](https://www.elkocountynv.net/your_services_2/document_center.php). The collector reconciles every numbered address and issuance row to each PDF's printed total before selecting new detached primary homes and explicitly described primary commercial offices or caregiver residences. Work outside those classes remains outside the feed. Each permit links to its source PDF page. The County issuer is separate from the City of Elko.
+
 - [Dashboard](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/data/permits.json)
 - [Permit CSV](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/data/permits.csv)

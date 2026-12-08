@@ -83,6 +83,44 @@
         "BSFD2026408839",
         "BSFD2026404444"
       ]
+    },
+    {
+      "state": "NV",
+      "issuer": "Elko County",
+      "county": "Elko",
+      "attribution": "Elko County Building & Safety, Monthly Building Permits Issued",
+      "source_url": "https://www.elkocountynv.net/your_services_2/document_center.php",
+      "adapter": "elko_monthly_pdf",
+      "id_field": "number",
+      "date_field": "issue_date",
+      "date_timezone": "America/Los_Angeles",
+      "classification_field": "category",
+      "classification_by_value": {
+        "SINGLE_FAMILY": "SINGLE_FAMILY",
+        "COMMERCIAL": "COMMERCIAL"
+      },
+      "fields": {
+        "address": "address",
+        "description": "description",
+        "valuation": "valuation",
+        "contractor": "contractor",
+        "source_status": "status"
+      },
+      "freshness_days": 60,
+      "scope": "Elko County-issued new detached single-family dwellings and explicitly described new primary commercial office and caregiver residence buildings. Covers the four latest consecutive published complete months. The official report separates issued dates from application dates. Accessory structures, additions, stand-alone trades, unspecified shells and industrial permits fall outside this scope.",
+      "controls": [
+        {"id": "26-0457", "date": "2026-08-03"},
+        {"id": "26-0498", "date": "2026-08-20"},
+        {"id": "26-0531", "date": "2026-09-02"},
+        {"id": "26-0286", "date": "2026-09-04"},
+        {"id": "26-0548", "date": "2026-09-10"},
+        {"id": "26-0478", "date": "2026-09-15"},
+        {"id": "26-0572", "date": "2026-10-19"},
+        {"id": "26-0587", "date": "2026-10-21"},
+        {"id": "26-0308", "date": "2026-10-26"},
+        {"id": "26-0460", "date": "2026-11-09"}
+      ],
+      "excluded_ids": ["26-0287", "26-0312", "26-0461", "26-0511", "26-0563", "26-0620", "26-0713", "26-0775"]
     }
   ]
 }
