@@ -15,6 +15,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
+from boulder_reports import read_boulder_reports
 from elko_reports import read_elko_reports
 
 
@@ -452,11 +453,13 @@ def run(config, data, public, as_of=None, acceptance=False, timestamp=None):
         start = end - timedelta(days=source.get("window_days", 90) - 1)
         retained = {key: row for key, row in history.items() if row["issuer"] == issuer}
         error = None
-        monthly_report = source["adapter"] == "elko_monthly_pdf"
+        monthly_reader = {
+            "elko_monthly_pdf": read_elko_reports, "boulder_monthly_xlsx": read_boulder_reports,
+        }.get(source["adapter"])
         report_counts = None
         try:
-            if monthly_report:
-                records, start, end, report_counts = read_elko_reports(source, observed_day, request)
+            if monthly_reader:
+                records, start, end, report_counts = monthly_reader(source, observed_day, request)
                 collected = pull(source, start, end, civil_timezone, records=records)
             else:
                 collected = pull(source, start, end, civil_timezone)
@@ -472,7 +475,7 @@ def run(config, data, public, as_of=None, acceptance=False, timestamp=None):
             source, previous_health.get(issuer, {}), issuer_history, collected,
             start, end, attempted, error, as_of=observed_day,
         ))
-        if monthly_report:
+        if monthly_reader:
             source_health[-1]["official_report_issue_totals"] = (
                 previous_health.get(issuer, {}).get("official_report_issue_totals") if error else report_counts
             )

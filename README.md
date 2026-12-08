@@ -6,6 +6,8 @@ Henderson coverage uses the city's [Open Development Permits residential layer](
 
 Elko County coverage uses the four latest consecutive complete months in the county's [Building & Safety archive](https://www.elkocountynv.net/your_services_2/document_center.php). The collector reconciles every numbered address and issuance row to each PDF's printed total before selecting new detached primary homes and explicitly described primary commercial offices or caregiver residences. Work outside those classes remains outside the feed. Each permit links to its source PDF page. The County issuer is separate from the City of Elko.
 
+Boulder City coverage uses the two latest consecutive reports from the city's [monthly permit archive](https://www.bcnv.org/Archive.aspx?AMID=37). The collector reconciles each report's printed total and selects new detached homes and multifamily buildings with both an issued status and an explicit Date Issued. Each permit links to the official workbook. Source health shows the archive's coverage dates and the date of the latest verified issuance.
+
 - [Dashboard](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/data/permits.json)
 - [Permit CSV](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/data/permits.csv)
