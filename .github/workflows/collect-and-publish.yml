@@ -32,6 +32,28 @@ jobs:
           --no-deps --require-hashes --force-reinstall -r requirements-elko.txt
       - name: Test replay and failure behavior
         run: python -m unittest discover -s tests -v
+      - name: Replay two official Boulder City registers
+        run: |
+          python - <<'PY'
+          from datetime import date
+          from pathlib import Path
+          from boulder_reports import read_boulder_reports
+          from collect import check_controls, configured_sources, load_json, pull, request, source_timezone
+
+          config = next(source for source in configured_sources(load_json(Path("source.json"), {}))
+                        if source["issuer"] == "Boulder City")
+
+          def collect():
+              rows, start, end, totals = read_boulder_reports(config, date(2026, 11, 1), request)
+              assert totals == {"2026-09": 72, "2026-10": 74}, totals
+              accepted = pull(config, start, end, source_timezone(config), records=rows)
+              assert len(accepted) == 30
+              check_controls(config, accepted, start, end)
+              return accepted
+
+          assert collect() == collect()
+          print("Verified and replayed 72 + 74 official rows, 30 qualifying issue IDs and dates")
+          PY
       - name: Verify official control and reconcile output
         run: python collect.py --acceptance --data "$RUNNER_TEMP/permit-data" --public "$RUNNER_TEMP/permit-public"
 
