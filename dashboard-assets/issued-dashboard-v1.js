@@ -41,6 +41,8 @@
 
   function officialEvidence(record) {
     const url = httpUrl(record.source_url);
+    if (record.issuer === 'Elko County' && url?.origin === 'https://www.elkocountynv.net' &&
+        /\.pdf$/i.test(url.pathname) && /^#page=[1-9]\d*$/.test(url.hash)) return url.href;
     // Nevada records use an official ArcGIS query for the exact permit number.
     const clause = url?.searchParams.get('where');
     return clause?.includes("'" + record.permit_number.replaceAll("'", "''") + "'") ? url.href : null;

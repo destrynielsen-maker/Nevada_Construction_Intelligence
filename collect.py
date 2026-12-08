@@ -15,6 +15,8 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
+from elko_reports import read_elko_reports
+
 
 USER_AGENT = "Construction Intelligence public building permit collector"
 FORMULA_PREFIXES = ("=", "+", "-", "@", "＝", "＋", "－", "＠")
@@ -278,11 +280,12 @@ def normalize(config, source, row, issued):
     }
 
 
-def pull(config, start, end, civil_timezone):
+def pull(config, start, end, civil_timezone, records=None):
     readers = {"arcgis": read_arcgis, "csv": read_csv}
-    loader = readers[config["adapter"]]
+    if records is None:
+        records = readers[config["adapter"]](config, start, end)
     accepted = {}
-    for raw, source in loader(config, start, end):
+    for raw, source in records:
         issued = official_date(raw[config["date_field"]], config, civil_timezone)
         if issued is None or not start <= issued <= end:
             continue
@@ -295,8 +298,7 @@ def pull(config, start, end, civil_timezone):
 
 
 def check_controls(config, collected, start, end):
-    control = config.get("control")
-    if control:
+    for control in config.get("controls", [config["control"]] if "control" in config else []):
         issue = date.fromisoformat(control["date"])
         if start <= issue <= end:
             key = f"{config['state']}:{config['issuer'].upper()}:{control['id'].upper()}"
@@ -332,9 +334,9 @@ def latest(rows):
     return max((row["issue_date"] for row in rows.values()), default=None)
 
 
-def make_health(config, previous, retained, collected, start, end, now, error):
+def make_health(config, previous, retained, collected, start, end, now, error, as_of=None):
     latest_date = latest(retained)
-    days_old = (end - date.fromisoformat(latest_date)).days if latest_date else None
+    days_old = ((as_of or end) - date.fromisoformat(latest_date)).days if latest_date else None
     stale_days = config.get("freshness_days", 45)
     freshness = "unknown" if days_old is None else "stale" if days_old > stale_days else "fresh"
     if error:
@@ -445,12 +447,19 @@ def run(config, data, public, as_of=None, acceptance=False, timestamp=None):
     for source in configured_sources(config):
         issuer = source["issuer"]
         civil_timezone = source_timezone(source)
-        end = as_of or now.astimezone(civil_timezone).date()
+        observed_day = as_of or now.astimezone(civil_timezone).date()
+        end = observed_day
         start = end - timedelta(days=source.get("window_days", 90) - 1)
         retained = {key: row for key, row in history.items() if row["issuer"] == issuer}
         error = None
+        monthly_report = source["adapter"] == "elko_monthly_pdf"
+        report_counts = None
         try:
-            collected = pull(source, start, end, civil_timezone)
+            if monthly_report:
+                records, start, end, report_counts = read_elko_reports(source, observed_day, request)
+                collected = pull(source, start, end, civil_timezone, records=records)
+            else:
+                collected = pull(source, start, end, civil_timezone)
             check_controls(source, collected, start, end)
         except (OSError, KeyError, ValueError, RuntimeError, csv.Error) as failure:
             if acceptance or not history_path.is_file():
@@ -461,8 +470,12 @@ def run(config, data, public, as_of=None, acceptance=False, timestamp=None):
         history.update(issuer_history)
         source_health.append(make_health(
             source, previous_health.get(issuer, {}), issuer_history, collected,
-            start, end, attempted, error,
+            start, end, attempted, error, as_of=observed_day,
         ))
+        if monthly_report:
+            source_health[-1]["official_report_issue_totals"] = (
+                previous_health.get(issuer, {}).get("official_report_issue_totals") if error else report_counts
+            )
     rows = sorted(history.values(), key=lambda item: (item["issue_date"], item["key"]), reverse=True)
     publish(public, data, config, rows, source_health)
     if len(source_health) == 1:

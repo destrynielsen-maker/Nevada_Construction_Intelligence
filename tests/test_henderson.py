@@ -9,8 +9,9 @@ from xml.etree import ElementTree as ET
 import collect
 
 
-CONFIG = collect.load_json(Path(__file__).resolve().parents[1] / "source.json", {})
-HENDERSON = next(source for source in CONFIG["additional_sources"] if source["issuer"] == "Henderson")
+STATE_CONFIG = collect.load_json(Path(__file__).resolve().parents[1] / "source.json", {})
+HENDERSON = next(source for source in STATE_CONFIG["additional_sources"] if source["issuer"] == "Henderson")
+CONFIG = {**STATE_CONFIG, "additional_sources": [HENDERSON]}
 
 
 def epoch(value):
