@@ -1,0 +1,48 @@
+{
+  "issuer": "Carson City",
+  "reviewed_at": "2026-12-11T20:11:13-08:00",
+  "cases": [
+    {
+      "case_id": "SUB-2026-0183",
+      "project_id": "plateau-phase-2",
+      "project_name": "Plateau Phase 2",
+      "meeting_date": "2026-11-05",
+      "stage": "extension_approved",
+      "site": "East end of Homestead Lane and Alluvial Road, APN 008-522-34",
+      "proposed_lots": null,
+      "proposed_square_feet": null,
+      "summary": "The Board voted 4–1 to extend the tentative subdivision map. City staff subsequently confirmed the December 5, 2028 recordation deadline.",
+      "official_agenda_url": "https://carsoncity.granicus.com/AgendaViewer.php?view_id=1&event_id=2543",
+      "official_evidence_url": "https://carsoncity.granicus.com/services/legistar/download/pdf/4507205/11-05-2026_Draft_Minutes__BOS_.pdf#page=5",
+      "official_pdf_sha256": "d3799857f2de18ddc6cee5512536b022dd4aff7d7a8a28e1e4f209ba270b222c"
+    },
+    {
+      "case_id": "SUB-2025-0139",
+      "project_id": "plateau-phase-2",
+      "project_name": "Plateau Phase 2",
+      "meeting_date": "2026-12-03",
+      "stage": "docket_reviewed",
+      "site": "East end of Homestead Lane and Alluvial Road, APN 008-522-34",
+      "proposed_lots": 51,
+      "proposed_square_feet": null,
+      "summary": "The Board agenda lists a final subdivision map for 51 single-family lots, common area and public right-of-way. The official case packet gives the proposal. The final-map vote and recordation remain unverified.",
+      "official_agenda_url": "https://carsoncity.granicus.com/AgendaViewer.php?view_id=1&event_id=2550",
+      "official_evidence_url": "https://carsoncity.granicus.com/services/legistar/download/pdf/4502706/SUB-2025-0139__Plateau__Memo__12.03.26.pdf#page=2",
+      "official_pdf_sha256": "de858480cfbb322cf4e6cbf2677a2fc211dc5235b901ad7e951ee26a82e69fb4"
+    },
+    {
+      "case_id": "LU-2026-0188",
+      "project_id": "college-parkway-childcare",
+      "project_name": "Boys & Girls Club childcare facility",
+      "meeting_date": "2026-12-15",
+      "stage": "hearing_scheduled",
+      "site": "1842 College Parkway, APN 008-921-07",
+      "proposed_lots": null,
+      "proposed_square_feet": 7500,
+      "summary": "The Planning Commission docket schedules a special-use hearing for a proposed 7,500-square-foot single-story childcare building.",
+      "official_agenda_url": "https://carsoncity.granicus.com/AgendaViewer.php?view_id=1&event_id=2563",
+      "official_evidence_url": "https://carsoncity.granicus.com/services/legistar/download/pdf/4550931/LU-2026-0188__1842_College_Parkway_-_PC_Staff_Report.pdf#page=1",
+      "official_pdf_sha256": "7063ea9ebc12ddb6f15ad25e41e9217fceff49b286525f33b15717dda638381c"
+    }
+  ]
+}
