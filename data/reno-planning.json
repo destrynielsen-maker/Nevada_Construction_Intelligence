@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "state": "NV",
+  "source_health": {
+    "issuer": "City of Reno",
+    "source_url": "https://www.reno.gov/business-development/development-services/planning-engineering-applications/land-development-projects.php",
+    "record_kind": "planning_case",
+    "status": "successful",
+    "scope": "partial",
+    "last_attempt_at": "2026-12-12T01:33:02+00:00",
+    "last_successful_refresh": "2026-12-12T01:33:02+00:00",
+    "latest_official_record_date": "2026-12-09",
+    "coverage_start": "2026-09-13",
+    "coverage_end": "2026-12-11",
+    "collected_count": 18,
+    "source_row_count": 21,
+    "retained_count": 18,
+    "source_last_edit": "2026-12-11T06:10:35.192000+00:00",
+    "limitation": "Partial coverage of City of Reno planning and engineering applications shown in the city's Land Development Projects map. City newsletter cases can be absent from the map, including LDC27-00051 and LDC27-00058 in November 2026. Dates are application submissions. Confirm approvals separately with the City."
+  },
+  "records": [
+    {
+      "key": "NV:CITY OF RENO:PAR27-00010:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "PAR27-00010",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-12-09",
+      "application_group": "Engineering",
+      "application_type": "Parcel Map",
+      "title": "Parcel Map for ABCDE LLC",
+      "description": "Parceling off approximately 1 acre from the 5.403 acre parcel to create 2 parcels.",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27PAR27-00010%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "164-450-12"
+      ],
+      "wards": [
+        "6"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:PAR27-00009:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "PAR27-00009",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-12-04",
+      "application_group": "Engineering",
+      "application_type": "Parcel Map",
+      "title": "Merger and Resubdivision Map for Our Lady of Snows",
+      "description": "This is a resubmittal of the Par26-00015.",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27PAR27-00009%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "014-042-17"
+      ],
+      "wards": [
+        "2"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:LDC27-00064:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "LDC27-00064",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-12-02",
+      "application_group": "Planning",
+      "application_type": "Land Development Case",
+      "title": "545 Modoc Ave. Remodel",
+      "description": "Remodel of an existing addition that is located to the North/East of the existing original dwelling.",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27LDC27-00064%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "014-194-18"
+      ],
+      "wards": [
+        "2"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:LDC27-00061:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "LDC27-00061",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-11-24",
+      "application_group": "Planning",
+      "application_type": "Land Development Case",
+      "title": "Sharlands Planned Unit Development Handbook Amendment",
+      "description": "A request has been made for a zoning map amendment to amend the Sharlands Planned Unit Development (PUD) Handbook.  The proposed amendment would add Cannabis Retail Store, Adult-Use as an allowed use on a single parcel (APN 212-133-01) within Planning Unit 8B. The ±0.87-acre parcel is located at the southeast corner of Sharlands Avenue and Robb Drive (6290 Sharlands Avenue). The subject site is zoned PUD, has a Master Plan land use designation of Suburban Mixed-Use (SMU), and is located within the McQueen Neighborhood Planning Area Overlay (MQ).",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27LDC27-00061%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "212-133-01"
+      ],
+      "wards": [
+        "5"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:PAR27-00008:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "PAR27-00008",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-11-23",
+      "application_group": "Engineering",
+      "application_type": "Parcel Map",
+      "title": "Downtown Damonte Parcel Map 1",
+      "description": "A parcel map is proposed at 1147 Damonte Ranch Parkway (APN: 140-211-12) in support of future development. Said map aims to split Parcel R-3 per Boundary Line Adjustment Map No. 6553, recorded as Document No. 5460204 on June 5, 2024 in the Official Records of Washoe County, NV into four (4) parcels. Presently, the subject property is vacant and is being graded under BLD26-05084E for future infrastructure to serve the Downtown Damonte development (BLD27-03397E).  The Master Plan designation is Suburban Mixed-Use, and the zoning is Planned Unit Development (PUD) within the Damonte Ranch Residential Special Planning Area. The subject parcel is 25.69 acres and lies in FEMA Flood Zone X (unshaded) per FIRM No. 32031C3261G dated March 16, 2009.",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27PAR27-00008%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "140-211-12"
+      ],
+      "wards": [
+        "6"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:LDC27-00060:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "LDC27-00060",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-11-23",
+      "application_group": "Planning",
+      "application_type": "Land Development Case",
+      "title": "High Sierra Power Sports Conditional Use Permit",
+      "description": "A request has been made for a conditional use permit to allow 12 or more automobiles, trucks, mobile homes, RVs, boats, or trailers to be stored onsite for sale or rental. The ±0.63-acre subject site is located on the west side of Market Street approximately ±285 feet north of its intersection with Automotive Way (2187 Market Street). The subject site is located in the Mixed Employment (ME) zoning district and has a Master Plan land use designation of Mixed-Employment (ME).",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27LDC27-00060%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [],
+      "wards": [],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:LDC27-00059:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "LDC27-00059",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-11-23",
+      "application_group": "Planning",
+      "application_type": "Land Development Case",
+      "title": "Maverik Conditional Use Permit",
+      "description": "A request has been made for a conditional use permit to allow operation between the hours of 11:00 p.m. and 6:00 a.m. The ±1.78-acre development site is located within two parcels totaling ±7.83 acres on the west side of East Golden Valley Road, approximately 580 feet southwest of its intersection with North Hills Boulevard. The subject site is zoned General Commercial (GC) and has a Master Plan land use designation of Suburban Mixed-Use (SMU).",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27LDC27-00059%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "088-201-45"
+      ],
+      "wards": [
+        "4"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:LDC27-00055:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "LDC27-00055",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-11-23",
+      "application_group": "Planning",
+      "application_type": "Land Development Case",
+      "title": "TCA Townhomes Time Extension",
+      "description": "A request has been made for a two-year time extension to record a final map for a previously approved tentative map set to expire on January 5, 2027 (LDC23-00017 – TCA Townhomes). The project includes: 1) a tentative map to develop a 202 lot single-family attached residential subdivision and; 2) a conditional use permit for: a) development of over 100 dwelling units in the General Commercial (GC) zoning district and; b) grading resulting in cuts deeper than 20 feet and/or fills greater than 10 feet in height.  The project is located on a ±14.51 acre portion of an overall ±31.15 acre site generally located ±1,200 feet west of the Robb Drive interchange on the south side of Interstate 80.  The site has is zoned GC and Single-Family Residential – 3 units per acre (SF-3), has Master Plan land use designations of Suburban Mixed-Use (SMU) and Single-Family Neighborhood (SF), and is within the McQueen Neighborhood Planning Area Overlay (MQ).",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27LDC27-00055%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "212-112-01"
+      ],
+      "wards": [
+        "2"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:LDC27-00054:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "LDC27-00054",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-11-23",
+      "application_group": "Planning",
+      "application_type": "Land Development Case",
+      "title": "TCA Leroy Street Tentative Map Time Extension",
+      "description": "A request has been made for a two-year time extension to record a final map for a previously approved tentative map set to expire on January 19, 2027 (LDC23-00016 – TCA Leroy Street). The project includes: 1) a tentative map to develop a 16 lot single-family detached subdivision and; 2) a major site plan review for: a) cluster development and; b) grading resulting in cuts deeper than 20 feet and/or fills greater than 10 feet in height.  The project is located on a ±6.64 acre portion of an overall ±10.14 acre site generally located ±500 east of the intersection of Mae Anne Avenue and Leroy Street, directly south of Interstate 80.  The site is zoned Single-Family Residential – 3 units per acre (SF-3) and General Commercial (GC), has Master Plan land use designations of Single-Family Neighborhood (SF) and Suburban Mixed-Use (SMU).",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27LDC27-00054%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "212-122-03"
+      ],
+      "wards": [
+        "2"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:LDC27-00050:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "LDC27-00050",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-11-09",
+      "application_group": "Planning",
+      "application_type": "Land Development Case",
+      "title": "Renown Cancer Tower Expansion",
+      "description": "A request has been made for a minor site plan review to allow for building height in excess of 85 feet within the Mixed-Use Urban (MU) zone.  The project site consists of a ±1.4 acre portion of an overall ±28.46 acre parcel that includes the Renown Health campus and is located south of East 2nd Street, ±625 feet east of Kirman Avenue and ±450 feet west of Pringle Way.  The site is zoned MU and has a Master Plan land use designation of Public/Quasi-Public (PQP).",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27LDC27-00050%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "012-150-24"
+      ],
+      "wards": [
+        "1"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:PAR27-00007:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "PAR27-00007",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-11-06",
+      "application_group": "Engineering",
+      "application_type": "Parcel Map",
+      "title": "Parcel Map for Greg and Kathy Rohlfing",
+      "description": "Not Available",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27PAR27-00007%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "011-211-15"
+      ],
+      "wards": [
+        "2"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:LDC27-00044:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "LDC27-00044",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-10-22",
+      "application_group": "Planning",
+      "application_type": "Land Development Case",
+      "title": "Quilici Ranch Multi-Family Site Mass Grading",
+      "description": "A request has been made for a major site plan review to allow for mass grading resulting in: 1) hillside development; 2) grading resulting in cuts deeper than 20 feet and/or fills greater than 10 feet in height; and 3) grading in the Parks, Greenways, and Open Space (PGOS) zone. The ±19.66-acre site is located northeast of the intersection of Quilici Meadow Parkway and South Quilici Crest Lane. The site is zoned Multi-Family Residential – 14 units per acre (MF-14) and Parks, Greenways, and Open Space (PGOS), is located within the Mortenson-Garson Overlay District (MGOD), and has Master Plan land use designations of Multi-Family Neighborhood (MF) and Parks, Greenways, and Open Space (PGOS).",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27LDC27-00044%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "236-021-19"
+      ],
+      "wards": [
+        "5"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:BLA27-00006:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "BLA27-00006",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-10-20",
+      "application_group": "Planning",
+      "application_type": "Boundary Line Adjustment",
+      "title": "Boundary Line Adjustment for 32 Webb Circle",
+      "description": "Webb Investments LLC is the current owner of Parcels A and B, as shown on Parcel Map No. 5794, recorded December 17, 2025, as File No. 5589344 in the Official Records of Washoe County, Nevada.\r\r\n\r\r\nThe proposed Boundary Line Adjustment will adjust the common boundary between the two parcels. The area to be conveyed consists of approximately 4.00± acres and is intended to increase the area of Parcel B while correspondingly reducing the area of Parcel A.\r\r\n\r\r\nApproval of this Record of Survey will result in the reconfiguration and redesignation of the two parcels. Parcel A will be redesignated as Parcel 1, and Parcel B will be redesignated as Parcel 2. The associated deed document will also relocate the existing easement along the common boundary to correspond with the adjusted boundary.\r\r\n\r\r\nApproval of this Boundary Line Adjustment will not modify the existing Industrial Commercial (IC) zoning designation or the Mixed-Use Urban (MU) Master Plan land use designation.",
+      "source_status": "In Progress",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27BLA27-00006%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "082-101-89"
+      ],
+      "wards": [
+        "4"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:BLA27-00005:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "BLA27-00005",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-10-15",
+      "application_group": "Planning",
+      "application_type": "Boundary Line Adjustment",
+      "title": "Boundary Line Adjustment for 9024 Iron Sky Court",
+      "description": "Schindler Trust, Robert A. & Janet F., is the current owner of Parcel 118, as shown on Tract Map No. 5319, recorded April 16, 2019, as File No. 4902637 in the Official Records of Washoe County, Nevada. Toll North Reno LLC is the current owner of Parcel B3, as shown on Tract Map No. 5491, recorded November 18, 2020, as File No. 5105359 in the Official Records of Washoe County, Nevada.\r\r\n\r\r\nThe proposed Boundary Line Adjustment will adjust the common boundary line between the two parcels. The area to be conveyed consists of approximately 442± square feet and is intended to increase the area of Parcel 118 while correspondingly reducing the area of Parcel B3.\r\r\n\r\r\nApproval of this Record of Survey will result in the reconfiguration and redesignation of the two parcels. Parcel 118 will be redesignated as Parcel B, and Parcel B3 will be redesignated as Parcel C. The associated deed document will also relocate the existing easement currently situated along the common boundary line to correspond with the adjusted boundary.\r\r\n\r\r\nApproval of this Boundary Line Adjustment will not modify the existing Planned Development (PD) zoning designation or the Urban Mixed-Use (MU) Master Plan land use designation.",
+      "source_status": "In Progress",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27BLA27-00005%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "234-761-19"
+      ],
+      "wards": [
+        "5"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:PAR27-00006:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "PAR27-00006",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-10-13",
+      "application_group": "Engineering",
+      "application_type": "Parcel Map",
+      "title": "Terminal Way Commercial PM",
+      "description": "Parcel map to accommodate future development",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27PAR27-00006%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "015-361-01"
+      ],
+      "wards": [
+        "3"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:LDC27-00042:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "LDC27-00042",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-10-13",
+      "application_group": "Planning",
+      "application_type": "Land Development Case",
+      "title": "Surge Street Tentative Map Time Extension",
+      "description": "A request has been made for a two-year time extension to record a final map for the previously approved Surge Street Tentative Map (LDC23-00010). The project includes a tentative map for a 16-lot single-family detached residential subdivision. The ±3.98-acre site is located ±700 feet northwest of the intersection of Lemmon Drive and Surge Street in the Single-Family Residential – 11 units per acre (SF-11) zoning district with a Mixed Neighborhood Master Plan land use designation.",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27LDC27-00042%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "080-191-29"
+      ],
+      "wards": [
+        "4"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:LDC27-00040:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "LDC27-00040",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-10-12",
+      "application_group": "Planning",
+      "application_type": "Land Development Case",
+      "title": "ASL Master Plan & Zoning Map Amendment",
+      "description": "A request has been made for: 1) a Master Plan amendment from ±0.63 acres of Mixed Neighborhood (MX) to ±0.63 acres of Suburban Mixed-Use (SMU); and 2) a zoning map amendment from ±0.63 acres of Multi-Family Residential - 14 Units Per Acre (MF-14), ±1.81 acres of General Commercial (GC), and ±1.13 acres of Mixed-Use Suburban (MS) to Specific Plan District (SPD). The ±3.57-acre site is comprised of five parcels located on the east and west sides of Twin Lakes Drive approximately ±500 feet north of its intersection with West Fourth Street (301, 620, 655, and 685 Twin Lakes Drive)",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27LDC27-00040%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "400-152-02"
+      ],
+      "wards": [
+        "1"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:PAR27-00005:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "PAR27-00005",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-10-01",
+      "application_group": "Engineering",
+      "application_type": "Parcel Map",
+      "title": "Parcel Map for Slide Side Junction LLC",
+      "description": "Slide Side Junction LLC is the current owner of Parcels C1 and C2, as shown on Parcel Map No. 5759, recorded March 10, 2025, as File No. 5524242, Official Records of Washoe County, Nevada. The owner has a development plan covering the land within both parcels. A Boundary Line Adjustment (BLA27-00001) is being processed for the two existing parcels. It will move their common lot line to create Parcels 1 and 2 and will record before this map does. This application requests approval of a Parcel Map to divide the newly configured Parcel 2 into three parcels: Parcels A, B, and C. Each proposed parcel has a buildable area, workable access, and a size suited to future commercial development.\r\r\nThe subject property is zoned Mixed-Use Suburban (MS) and has a Master Plan land use designation of Suburban Mixed-Use (SMU). This Parcel Map will not change either designation. The resulting parcels will meet the minimum lot size, dimensional, and setback standards of the MS zoning district, and future commercial uses are consistent with the intent of the SMU designation. The proposed map creates a lot pattern suited to commercial development and will not adversely affect surrounding properties. The applicant respectfully requests approval.",
+      "source_status": "In Review",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27PAR27-00005%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "049-392-19"
+      ],
+      "wards": [
+        "6"
+      ],
+      "first_observed_at": "2026-12-12T01:33:02+00:00",
+      "last_observed_at": "2026-12-12T01:33:02+00:00",
+      "revisions": []
+    }
+  ]
+}
