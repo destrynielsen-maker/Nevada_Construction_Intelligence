@@ -7,15 +7,15 @@
     "record_kind": "planning_case",
     "status": "successful",
     "scope": "partial",
-    "last_attempt_at": "2026-12-12T04:18:56+00:00",
-    "last_successful_refresh": "2026-12-12T04:18:56+00:00",
+    "last_attempt_at": "2026-12-12T14:42:25+00:00",
+    "last_successful_refresh": "2026-12-12T14:42:25+00:00",
     "latest_official_record_date": "2026-12-09",
-    "coverage_start": "2026-09-13",
-    "coverage_end": "2026-12-11",
-    "collected_count": 18,
-    "source_row_count": 21,
-    "retained_count": 18,
-    "source_last_edit": "2026-12-11T06:10:35.192000+00:00",
+    "coverage_start": "2026-09-14",
+    "coverage_end": "2026-12-12",
+    "collected_count": 19,
+    "source_row_count": 23,
+    "retained_count": 19,
+    "source_last_edit": "2026-12-12T06:10:41.738000+00:00",
     "limitation": "Partial coverage of City of Reno planning and engineering applications shown in the city's Land Development Projects map. City newsletter cases can be absent from the map, including LDC27-00051 and LDC27-00058 in November 2026. Dates are application submissions. Confirm approvals separately with the City."
   },
   "records": [
@@ -42,7 +42,7 @@
         "6"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -68,7 +68,7 @@
         "2"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -94,7 +94,7 @@
         "2"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -120,7 +120,7 @@
         "5"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -146,7 +146,7 @@
         "6"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -168,7 +168,7 @@
       "parcels": [],
       "wards": [],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -194,7 +194,7 @@
         "4"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -220,7 +220,7 @@
         "2"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -246,7 +246,33 @@
         "2"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
+      "revisions": []
+    },
+    {
+      "key": "NV:CITY OF RENO:BLA27-00007:SUBMITTED",
+      "state": "NV",
+      "issuer": "City of Reno",
+      "city": "Reno",
+      "county": "Washoe",
+      "record_kind": "planning_case",
+      "case_id": "BLA27-00007",
+      "event_type": "application_submitted",
+      "submitted_date": "2026-11-23",
+      "application_group": "Planning",
+      "application_type": "Boundary Line Adjustment",
+      "title": "Boundary Line Adjustment for 3423 Hera Street",
+      "description": "Boundary line adjustment to increase size of common area across adjacent parcels",
+      "source_status": "In Progress",
+      "source_url": "https://services5.arcgis.com/RjM4BJrv5ZkqP4XC/arcgis/rest/services/LDC_Projects_view/FeatureServer/0/query?where=case_number+%3D+%27BLA27-00007%27+AND+serv_prov_code+%3D+%27RENO%27&outFields=ObjectId%2Cserv_prov_code%2Cb1_appl_status%2Cb1_file_dd%2Cb1_per_group%2Cb1_per_type%2Cproject_title%2Ccase_number%2Cwork_description%2Cparcel_number%2Cward&returnGeometry=false&f=pjson",
+      "parcels": [
+        "165-471-01"
+      ],
+      "wards": [
+        "3"
+      ],
+      "first_observed_at": "2026-12-12T14:42:25+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -272,7 +298,7 @@
         "1"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -298,7 +324,7 @@
         "2"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -324,7 +350,7 @@
         "5"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -350,7 +376,7 @@
         "4"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -376,7 +402,7 @@
         "5"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -402,7 +428,7 @@
         "3"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -428,7 +454,7 @@
         "4"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -454,7 +480,7 @@
         "1"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     },
     {
@@ -480,7 +506,7 @@
         "6"
       ],
       "first_observed_at": "2026-12-12T01:33:02+00:00",
-      "last_observed_at": "2026-12-12T04:18:56+00:00",
+      "last_observed_at": "2026-12-12T14:42:25+00:00",
       "revisions": []
     }
   ]
