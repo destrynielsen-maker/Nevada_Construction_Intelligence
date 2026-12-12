@@ -20,6 +20,8 @@
   let permits = [];
   let matched = [];
   let snapshotDay = '';
+  let publishedStart = '';
+  let publishedEnd = '';
   let page = 1;
   let loaded = false;
   const geography = PermitGeography.mount({
@@ -37,8 +39,8 @@
 
   function httpUrl(value) {
     try {
-      const url = new URL(value);
-      return ['https:', 'http:'].includes(url.protocol) ? url : null;
+      const safe = PermitUI.safeExternalUrl(value);
+      return safe ? new URL(safe) : null;
     } catch {
       return null;
     }
@@ -54,8 +56,29 @@
         /^\/DocumentCenter\/View\/[1-9]\d*(?:\/[^/]+)?$/.test(url.pathname) &&
         /^#page=[1-9]\d*$/.test(url.hash) && !url.search) return url.href;
     // The GIS issuers use an official ArcGIS query for the exact permit number.
-    const clause = url?.searchParams.get('where');
-    return clause?.includes("'" + record.permit_number.replaceAll("'", "''") + "'") ? url.href : null;
+    if (!url || !/\/(?:FeatureServer|MapServer)\/\d+\/query\/?$/i.test(url.pathname)) return null;
+    const equality = url.searchParams.get('where')?.match(/^\s*[a-z_]\w*\s*=\s*'((?:[^']|'')*)'\s*$/i);
+    return equality?.[1].replaceAll("''", "'") === record.permit_number ? url.href : null;
+  }
+
+  function officialAction(record) {
+    const evidence = officialEvidence(record);
+    const url = httpUrl(evidence || record.source_url);
+    if (!url) return {url: null, label: 'Official link unavailable', note: 'A stable official link was not provided in this published record.'};
+    if (!evidence && (url.searchParams.has('where') || url.searchParams.has('$where') || /^#\/permit\//i.test(url.hash))) {
+      return {url: null, label: 'Official record link unavailable', note: 'The published record link could not be matched to this permit. Review the collected fields and source information.'};
+    }
+    const report = /\.pdf$/i.test(url.pathname) || /\/(?:DocumentCenter\/View|Archive\/ViewFile\/Item)\//i.test(url.pathname)
+      || /\/Archive\.aspx$/i.test(url.pathname);
+    if (report) return {url: url.href, label: 'Open official report', individual: false,
+      note: url.hash.startsWith('#page=') ? `Report evidence is on page ${url.hash.slice(6)}. Find permit ${record.permit_number} on that page.`
+        : `This official report contains multiple records. Find permit ${record.permit_number} in the report.`};
+    if (evidence) return {url: url.href, label: 'Open official record', individual: true, note: ''};
+    if (/\.csv$/i.test(url.pathname)) return {url: url.href, label: 'Open official dataset', individual: false,
+      note: `An individual record URL is not provided. Find permit ${record.permit_number} in the official dataset.`};
+    const search = /search|SearchForm/i.test(url.href);
+    return {url: url.href, label: search ? 'Search official permits' : 'Open official source', individual: false,
+      note: `An individual record URL is not provided. Use permit ${record.permit_number} to locate the record at the source.`};
   }
 
   function evidenceLink(url, label) {
@@ -84,13 +107,22 @@
     }
     if (record.contractor) site.append(textNode('div', record.contractor + ' · Reported contractor', 'record-context'));
 
-    const detail = textNode('a', record.permit_number);
+    const action = officialAction(record);
+    const permit = document.createElement('div');
+    permit.append(action.individual ? evidenceLink(action.url, record.permit_number) : textNode('span', record.permit_number));
+    const detail = textNode('a', 'View details');
     detail.href = PermitUI.detailHref(record.key);
-    const evidence = officialEvidence(record);
+    detail.setAttribute('aria-label', `View details for permit ${record.permit_number}`);
+    const detailLine = document.createElement('div');
+    detailLine.append(detail);
+    permit.append(detailLine);
+    const official = document.createElement('div');
+    official.append(action.url ? evidenceLink(action.url, action.label) : textNode('span', action.label));
+    if (!action.individual) official.append(textNode('div', action.note, 'record-context'));
     const cells = [
-      ['Project or address', site], ['Issuer', record.issuer], ['Permit', detail],
+      ['Project or address', site], ['Issuer', record.issuer], ['Permit / details', permit],
       ['Issued', record.issue_date], ['Permit type', permitType(record)],
-      ['Official evidence', evidence ? evidenceLink(evidence, 'Official record') : 'Unavailable']
+      ['Official source', official]
     ];
     for (const [label, content] of cells) {
       const cell = document.createElement('td');
@@ -125,12 +157,14 @@
     const rows = matched.slice(offset, offset + pageSize);
     element('records').replaceChildren(...rows.map(row));
     const count = matched.length.toLocaleString();
-    element('count').textContent = invalidRange ? 'Choose an end date on or after the start date.'
-      : matched.length ? `${count} matching ${matched.length === 1 ? 'permit' : 'permits'}`
-      : 'No published issued permits match these filters.';
+    const first = matched.length ? offset + 1 : 0;
+    const last = offset + rows.length;
+    element('count').textContent = `${count} matching issued permits · Showing ${first.toLocaleString()}–${last.toLocaleString()}`
+      + (invalidRange ? '. Choose an end date on or after the start date.' : '');
     element('window').textContent = start && end ? `Official issue dates ${start} to ${end}`
       : start ? `Official issue dates on or after ${start}`
-      : end ? `Official issue dates on or before ${end}` : 'All published official issue dates';
+      : end ? `Official issue dates on or before ${end}`
+      : publishedStart ? `All published official issue dates (${publishedStart} to ${publishedEnd})` : 'All published official issue dates; no records available';
     element('export').disabled = matched.length === 0;
     element('pager').hidden = pages === 1;
     element('position').textContent = `Page ${page} of ${pages}`;
@@ -202,6 +236,11 @@
     render(true);
   });
   element('period').addEventListener('input', filterPeriod);
+  element('show-all').addEventListener('click', () => {
+    for (const id of ['search', 'issuer', 'type', 'period', 'start', 'end']) element(id).value = '';
+    geography.clear();
+    render(true);
+  });
   element('previous').addEventListener('click', () => { page -= 1; render(false); });
   element('next').addEventListener('click', () => { page += 1; render(false); });
   element('export').addEventListener('click', () => {
@@ -218,12 +257,19 @@
     if (status) updateHealth(status, data?.generated_at);
     else element('health').textContent = 'The source-health snapshot could not be loaded.';
     if (!Array.isArray(data?.permits)) {
+      element('published').textContent = 'Published permit count unavailable.';
       element('count').textContent = 'The published permit data could not be loaded.';
       return;
     }
     snapshotDay = data.generated_at?.slice(0, 10);
     permits = data.permits.filter(record => record.record_kind === 'building_permit'
       && record.stage === 'issued' && record.issued_flag === true && issuedDate.test(record.issue_date));
+    const dates = permits.map(record => record.issue_date).sort();
+    publishedStart = dates[0] || '';
+    publishedEnd = dates[dates.length - 1] || '';
+    element('published').textContent = `${permits.length.toLocaleString()} published issued permits · Snapshot ${data.generated_at || 'date unavailable'}`;
+    if (data.permits.length !== permits.length) element('published').textContent += ` · ${(data.permits.length - permits.length).toLocaleString()} other published records outside issued-permit scope`;
+    element('show-all').disabled = false;
     geography.setRecords(permits);
     const recordsByKey = new Map(permits.map(record => [record.key, record]));
     addChoices('issuer', [...sourceByIssuer.keys(), ...permits.map(record => record.issuer)]);
@@ -231,14 +277,17 @@
     PermitUI.installDetails(key => {
       const record = recordsByKey.get(key);
       if (!record) return null;
+      const action = officialAction(record);
       return {
         title: permitTitle(record), issuer: record.issuer, id: record.permit_number,
         classification: permitType(record), milestone: 'Issued', officialDate: record.issue_date,
         address: record.address, units: record.units, valuation: record.valuation,
-        description: record.description, evidenceUrl: officialEvidence(record),
+        description: record.description, evidenceUrl: action.url, evidenceLabel: action.label,
         sourceUrl: sourceByIssuer.get(record.issuer)?.source_url,
+        sourceLabel: 'Open source information', linkNote: action.note, collectedRecord: record,
         parties: record.contractor ? [{name: record.contractor, role: 'Reported contractor'}] : [],
-        facts: [['Source status', record.source_status], ['First observed', record.first_observed_at]]
+        facts: [['Source status', record.source_status], ['First observed', record.first_observed_at],
+          ['Last observed', record.last_observed_at], ['Record ID', record.key]]
       };
     });
     loaded = true;
