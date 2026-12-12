@@ -45,12 +45,26 @@ function permit(index, overrides = {}) {
 function nodesOf(node, tag) { return [node, ...node.children.filter(child => typeof child === 'object').flatMap(child => nodesOf(child, tag))].filter(child => !tag || child.tagName === tag.toUpperCase()); }
 
 test('every matching permit is accessible across pages, and counts, filters and export use the complete result', async () => {
-  const issued = Array.from({length: 55}, (_, index) => permit(index));
+  const overrides = [
+    {valuation: 123.45}, {classification: 'MULTIFAMILY', valuation: 0},
+    {classification: 'COMMERCIAL'}, {classification: 'RESIDENTIAL', valuation: '2.30'},
+  ];
+  const issued = Array.from({length: 55}, (_, index) => permit(index, overrides[index]));
   const input = [...issued, permit(56, {record_kind: 'planning', stage: 'application'}), permit(57, {issued_flag: false})];
   const b = await dashboard(input);
   assert.match(b.get('published').textContent, /55 published issued permits/);
   assert.match(b.get('published').textContent, /2 other published records/);
   assert.match(b.get('count').textContent, /55 matching issued permits · Showing 1–25/);
+  assert.equal(b.get('matching').textContent, '55');
+  assert.equal(b.get('single-family').textContent, '52');
+  assert.equal(b.get('multifamily').textContent, '1');
+  assert.equal(b.get('commercial').textContent, '1');
+  assert.equal(b.get('other-type').textContent, '1');
+  assert.equal(b.get('other-type-label').textContent, 'Other residential');
+  assert.equal(b.get('valuation').textContent, '$125.75');
+  assert.equal(b.get('valuation-coverage').textContent, 'Value reported for 3 of 55 records');
+  assert.match(b.get('updated').textContent, /MST/);
+  assert.equal(b.get('updated').datetime, '2026-12-12T12:00:00Z');
   const ids = [];
   for (let page = 0; page < 3; page++) {
     ids.push(...b.get('records').children.map(row => row.dataset.permitKey));
@@ -59,12 +73,15 @@ test('every matching permit is accessible across pages, and counts, filters and 
   assert.equal(new Set(ids).size, 55);
   assert.deepEqual([...ids].sort(), issued.map(record => record.key).sort());
   assert.match(b.get('count').textContent, /Showing 51–55/);
+  assert.equal(b.get('valuation').textContent, '$125.75');
   b.fire('export');
   assert.equal(b.exported().rows.length, 55);
   const idColumn = b.exported().headers.indexOf('key');
   assert.deepEqual(Array.from(b.exported().rows, row => row[idColumn]).sort(), issued.map(record => record.key).sort());
   b.get('issuer').value = 'Issuer B'; b.fire('issuer', 'input');
   assert.match(b.get('count').textContent, /27 matching issued permits · Showing 1–25/);
+  assert.equal(b.get('valuation').textContent, '$2.30');
+  assert.equal(b.get('valuation-coverage').textContent, 'Value reported for 2 of 27 records');
   b.get('search').value = 'no record matches this'; b.fire('search', 'input');
   assert.match(b.get('count').textContent, /0 matching issued permits · Showing 0–0/);
   if (b.geographic.enabled) b.geographic.city = 'Town B'; b.get('period').value = 'custom'; b.get('start').value = '2026-12-10';
@@ -112,6 +129,15 @@ test('stored report, dataset, and manual-search links retain their original evid
       assert.equal(detail.evidenceLabel, label, record.key);
       assert.equal(detail.collectedRecord, record);
     }
+  }
+  if (name.startsWith('Nevada')) {
+    const elko = snapshot.find(record => record.key === 'NV:ELKO COUNTY:26-0460');
+    assert.ok(elko, 'Elko official report control');
+    const detail = b.details(elko.key);
+    assert.equal(detail.evidenceUrl, elko.source_url);
+    assert.match(detail.evidenceUrl, /#page=3$/);
+    assert.equal(detail.evidenceLabel, 'Open official report');
+    assert.match(detail.linkNote, /page 3.*26-0460/);
   }
   assert.equal(new Set(snapshot.map(record => record.key)).size, snapshot.length);
 });

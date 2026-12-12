@@ -5,72 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nevada issued building permits</title>
 <script src="assets/permit-appearance-v1.js"></script>
-<style>
-  * { box-sizing: border-box; }
-  body { margin: 0; color: var(--text); background: var(--page); font: 16px/1.5 system-ui, sans-serif; }
-  main { max-width: 85rem; padding: 1.5rem clamp(.75rem, 3vw, 2.25rem); margin: auto; }
-  h1 { font-size: clamp(1.65rem, 4vw, 3rem); line-height: 1.1; margin: .75rem 0; }
-  h2 { font-size: 1.2rem; margin: .25rem 0 .6rem; }
-  p { margin: .5rem 0; }
-  nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: .75rem 0; }
-  .permit-heading { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: .25rem 1rem; }
-  .permit-heading .appearance-control { margin: .25rem 0; }
-  .pane { border: 1px solid var(--line); border-radius: .5rem; background: var(--panel); padding: 1rem; margin: 1rem 0; }
-  .filters.permit-toolbar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); align-items: end; gap: .7rem; }
-  .filters label { display: grid; gap: .2rem; min-width: 0; }
-  .filters input, .filters select { width: 100%; min-width: 0; }
-  .filter-summary { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin: .75rem 0; }
-  .record-context { color: var(--muted); }
-  .source-status { margin: .4rem 0 .7rem; }
-  .source-status summary { cursor: pointer; }
-  .source-status dl { display: grid; grid-template-columns: minmax(7rem, max-content) minmax(0, 1fr); gap: .25rem .7rem; margin: .5rem 0; }
-  .source-status dd { margin: 0; overflow-wrap: anywhere; }
-  .scroll { overflow-x: auto; }
-  .permit-results :is(th, td) { padding: .5rem; border-block-end: 1px solid var(--line); }
-  .permit-results td { vertical-align: top; }
-  .permit-results a { display: inline-flex; align-items: center; min-height: 44px; }
-  .permit-results strong { display: inline-block; padding-block: .4rem; }
-  @media (max-width: 46rem) {
-    .filters.permit-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .filters > label:first-child { grid-column: 1 / -1; }
-    .permit-results td { padding: .2rem 0; border: 0; }
-    .permit-results strong { padding-block: 0; }
-  }
-</style>
 <link rel="stylesheet" href="assets/permit-ui-v1.css">
 <link rel="stylesheet" href="assets/permit-geography-v1.css">
+<link rel="stylesheet" href="assets/dashboard-layout-v1.css">
 <script defer src="assets/permit-ui-v1.js"></script>
 <script defer src="assets/permit-geography-v1.js"></script>
 <script defer src="assets/issued-dashboard-v1.js"></script>
 </head>
-<body>
+<body class="permit-dashboard">
+<header class="permit-heading">
+  <div>
+    <h1>Nevada issued building permits</h1>
+    <p class="record-context">Published snapshot · <time id="updated">Loading…</time></p>
+  </div>
+  <div class="appearance-control">
+    <label for="appearance">Appearance</label>
+    <select id="appearance">
+      <option value="light">Soft Light</option>
+      <option value="dark">Slate Dark</option>
+      <option value="system">Use System</option>
+    </select>
+  </div>
+</header>
 <main>
-  <header class="permit-heading">
-    <div>
-      <h1>Nevada issued building permits</h1>
-      <p>Building permits with verified official issue dates.</p>
-    </div>
-    <div class="appearance-control">
-      <label for="appearance">Appearance</label>
-      <select id="appearance">
-        <option value="light">Soft Light</option>
-        <option value="dark">Slate Dark</option>
-        <option value="system">Use System</option>
-      </select>
-    </div>
-  </header>
-  <nav aria-label="Data and coverage">
-    <a href="#coverage">Issuer coverage and source health</a>
-    <a href="data/permits.json">Permits JSON</a>
-    <a href="data/permits.csv">Permits CSV</a>
-    <a href="data/permits.csv.html">Readable CSV</a>
-    <a href="reno-planning.html">Reno planning applications</a>
-    <a href="data/carson-city-planning.csv.html">Carson City planning</a>
-    <a href="#subscriptions">RSS feeds</a>
-  </nav>
-  <section class="pane" aria-label="Find issued permits">
-    <div class="filters permit-toolbar">
-      <label>Find a permit <input id="search" type="search" placeholder="Number, project, address, or named firm"></label>
+  <section class="panel" aria-label="Find issued permits">
+    <nav class="planning-reader" aria-label="Planning records">
+      <a href="reno-planning.html">Reno planning applications</a>
+      <a href="data/carson-city-planning.csv.html">Carson City planning</a>
+    </nav>
+    <div class="filters permit-toolbar record-filters">
+      <label for="search">Find a permit <input id="search" type="search" placeholder="Number, project, address, or firm"></label>
       <label>Issuer <select id="issuer"><option value="">All issuers</option></select></label>
       <div id="county-filter"></div>
       <div id="city-filter"></div>
@@ -88,51 +52,90 @@
         <option value="permit">Permit number</option>
         <option value="issuer">Issuer</option>
       </select></label>
-      <label>Issued on or after <input id="start" type="date"></label>
-      <label>Issued on or before <input id="end" type="date"></label>
     </div>
-    <div class="filter-summary permit-toolbar">
-      <div>
-        <p id="published" role="status">Loading published totals…</p>
-        <p id="count" role="status">Loading permits…</p>
-        <p id="window" class="record-context"></p>
+    <div class="filter-actions">
+      <details id="custom-dates">
+        <summary>Custom dates</summary>
+        <div class="permit-toolbar">
+          <label>Issued on or after <input id="start" type="date"></label>
+          <label>Issued on or before <input id="end" type="date"></label>
+        </div>
+      </details>
+      <div class="permit-toolbar">
+        <button id="export" type="button" aria-label="Export filtered CSV" disabled>Export CSV</button>
+        <button id="show-all" type="button" aria-label="Reset filters" disabled>Reset</button>
       </div>
-      <button id="show-all" type="button" disabled>Show all published permits</button>
-      <button id="export" type="button" disabled>Export filtered CSV</button>
     </div>
-    <p class="record-context">Totals cover published issued permits from the listed sources. Planning activity is separate. View details opens all collected fields; official links open the government record, report, or dataset.</p>
-    <div class="scroll">
-      <table class="permit-results">
-        <thead><tr><th scope="col">Project or address</th><th scope="col">Issuer</th><th scope="col">Permit / details</th><th scope="col">Issued</th><th scope="col">Permit type</th><th scope="col">Official source</th></tr></thead>
-        <tbody id="records"></tbody>
-      </table>
+    <p id="published" class="inventory-line" role="status">Loading published inventory…</p>
+    <div class="record-metrics" aria-label="Matching records summary">
+      <div class="card"><div class="label">Matching permits</div><div class="value" id="matching">—</div></div>
+      <div class="card"><div class="label">Single-family</div><div class="value" id="single-family">—</div></div>
+      <div class="card"><div class="label">Multifamily</div><div class="value" id="multifamily">—</div></div>
+      <div class="card"><div class="label">Commercial</div><div class="value" id="commercial">—</div></div>
+      <div class="card" id="other-type-card" hidden><div class="label" id="other-type-label">Other or unspecified</div><div class="value" id="other-type">—</div></div>
+      <div class="card valuation-card">
+        <div class="label">Reported permit valuation</div>
+        <div class="value" id="valuation">—</div>
+        <div class="label" id="valuation-coverage"></div>
+      </div>
+    </div>
+    <p id="window" class="evidence-summary record-context"></p>
+  </section>
+
+  <section class="panel results-panel" aria-labelledby="results-heading">
+    <div class="result-heading">
+      <h2 id="results-heading">Issued permit records</h2>
+      <p id="count" role="status">Loading permits…</p>
     </div>
     <nav class="permit-pager" aria-label="Result pages" id="pager" hidden>
       <button id="previous" type="button">Previous</button>
       <span id="position" aria-live="polite"></span>
       <button id="next" type="button">Next</button>
     </nav>
+    <div class="scroll">
+      <table class="permit-results" id="permit-results">
+        <thead><tr><th scope="col">Project or address</th><th scope="col">Issuer</th><th scope="col">Record</th><th scope="col">Issued</th><th scope="col">Permit type</th><th scope="col">Valuation</th><th scope="col">Official source</th></tr></thead>
+        <tbody id="records"></tbody>
+      </table>
+    </div>
   </section>
-  <section class="pane permit-health" aria-labelledby="coverage">
-    <h2 id="coverage">Issuer coverage and source health</h2>
-    <p id="health" role="status">Loading source health…</p>
-    <div id="sources"></div>
-    <nav aria-label="Source health downloads">
-      <a href="data/source-health.csv">Source health CSV</a>
-      <a href="data/sources.json">Source health JSON</a>
-      <a href="data/source-health.csv.html">Readable source health CSV</a>
-    </nav>
-  </section>
-  <section aria-labelledby="subscriptions">
-    <h2 id="subscriptions">RSS subscriptions</h2>
-    <nav aria-label="RSS subscriptions">
-      <a href="feeds/new-construction.xml">New construction</a>
-      <a href="feeds/single-family.xml">Single-family</a>
-      <a href="feeds/multifamily.xml">Multifamily</a>
-      <a href="feeds/commercial.xml">Commercial</a>
-      <a href="feeds/top-opportunities.xml">Top opportunities</a>
-    </nav>
-  </section>
+
+  <div class="dashboard-secondary">
+    <details id="coverage" data-secondary>
+      <summary>Source coverage</summary>
+      <p>Published records cover selected issued building permits from the listed issuers.</p>
+      <div id="source-coverage"></div>
+    </details>
+    <details class="permit-health" id="collector-health" data-secondary>
+      <summary>Collector health</summary>
+      <p id="health" role="status">Loading source health…</p>
+      <div id="sources"></div>
+    </details>
+    <details id="downloads" data-secondary>
+      <summary>Downloads and data notes</summary>
+      <p>Dates in the permit inventory are official issue dates. Reported valuations are summed for the full set of matching records.</p>
+      <nav aria-label="Permit downloads">
+        <a href="data/permits.json">Permits JSON</a>
+        <a href="data/permits.csv">Permits CSV</a>
+        <a href="data/permits.csv.html">Readable CSV</a>
+      </nav>
+      <nav aria-label="Source health downloads">
+        <a href="data/source-health.csv">Source health CSV</a>
+        <a href="data/sources.json">Source health JSON</a>
+        <a href="data/source-health.csv.html">Readable source health CSV</a>
+      </nav>
+    </details>
+    <details id="subscriptions" data-secondary>
+      <summary>RSS feeds</summary>
+      <nav aria-label="RSS subscriptions">
+        <a href="feeds/new-construction.xml">New construction</a>
+        <a href="feeds/single-family.xml">Single-family</a>
+        <a href="feeds/multifamily.xml">Multifamily</a>
+        <a href="feeds/commercial.xml">Commercial</a>
+        <a href="feeds/top-opportunities.xml">Top opportunities</a>
+      </nav>
+    </details>
+  </div>
 </main>
 </body>
 </html>

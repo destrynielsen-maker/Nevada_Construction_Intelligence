@@ -17,6 +17,13 @@
     issuer: (first, second) => first.issuer.localeCompare(second.issuer) || byPermit(first, second),
   };
   const sourceByIssuer = new Map();
+  const dollar = new Intl.NumberFormat('en-US', {style: 'currency', currency: 'USD'});
+  const snapshotTime = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Denver', month: 'short', day: 'numeric', year: 'numeric',
+    hour: 'numeric', minute: '2-digit', timeZoneName: 'short',
+  });
+  const typeCards = [['single-family', 'SINGLE_FAMILY'], ['multifamily', 'MULTIFAMILY'], ['commercial', 'COMMERCIAL']];
+  const namedTypes = new Set(typeCards.map(([, type]) => type));
   let permits = [];
   let matched = [];
   let snapshotDay = '';
@@ -97,6 +104,12 @@
     return record.project_name || record.address || record.permit_number;
   }
 
+  function numberOrNull(value) {
+    if (typeof value !== 'number' && (typeof value !== 'string' || !value.trim())) return null;
+    const number = Number(value);
+    return Number.isFinite(number) ? number : null;
+  }
+
   function row(record) {
     const result = document.createElement('tr');
     result.dataset.permitKey = record.key;
@@ -119,10 +132,11 @@
     const official = document.createElement('div');
     official.append(action.url ? evidenceLink(action.url, action.label) : textNode('span', action.label));
     if (!action.individual) official.append(textNode('div', action.note, 'record-context'));
+    const valuation = numberOrNull(record.valuation);
     const cells = [
-      ['Project or address', site], ['Issuer', record.issuer], ['Permit / details', permit],
+      ['Project or address', site], ['Issuer', record.issuer], ['Record', permit],
       ['Issued', record.issue_date], ['Permit type', permitType(record)],
-      ['Official source', official]
+      ['Valuation', valuation == null ? 'Unknown' : dollar.format(valuation)], ['Official source', official],
     ];
     for (const [label, content] of cells) {
       const cell = document.createElement('td');
@@ -131,6 +145,33 @@
       result.append(cell);
     }
     return result;
+  }
+
+  function renderSummary(records) {
+    const totals = new Map();
+    let reportedCents = 0;
+    let reportedCount = 0;
+    let otherTypes = 0;
+    let otherResidential = 0;
+    for (const record of records) {
+      const type = record.classification;
+      totals.set(type, (totals.get(type) || 0) + 1);
+      if (!namedTypes.has(type)) otherTypes += 1;
+      if (type === 'RESIDENTIAL') otherResidential += 1;
+      const valuation = numberOrNull(record.valuation);
+      if (valuation != null) {
+        reportedCents += Math.round(valuation * 100);
+        reportedCount += 1;
+      }
+    }
+    element('matching').textContent = records.length.toLocaleString();
+    for (const [id, type] of typeCards) element(id).textContent = (totals.get(type) || 0).toLocaleString();
+    element('other-type-card').hidden = otherTypes === 0;
+    element('other-type').textContent = otherTypes.toLocaleString();
+    element('other-type-label').textContent = otherTypes === otherResidential ? 'Other residential' : 'Other or unspecified';
+    element('valuation').textContent = reportedCount ? dollar.format(reportedCents / 100) : '—';
+    element('valuation-coverage').textContent = 'Value reported for ' + reportedCount.toLocaleString()
+      + ' of ' + records.length.toLocaleString() + ' records';
   }
 
   function render(resetPage) {
@@ -151,6 +192,7 @@
         && (!end || record.issue_date <= end) && geography.matches(record);
     }).sort((first, second) => compare(first, second) || first.key.localeCompare(second.key));
 
+    renderSummary(matched);
     const pages = Math.max(1, Math.ceil(matched.length / pageSize));
     page = Math.min(pages, page);
     const offset = (page - 1) * pageSize;
@@ -177,7 +219,9 @@
     if (!period) {
       element('start').value = '';
       element('end').value = '';
-    } else if (period !== 'custom' && snapshotDay) {
+    } else if (period === 'custom') {
+      element('custom-dates').open = true;
+    } else if (snapshotDay) {
       const end = new Date(snapshotDay + 'T00:00:00Z');
       const start = new Date(end);
       start.setUTCDate(end.getUTCDate() - Number(period) + 1);
@@ -195,6 +239,12 @@
     }
   }
 
+  function factList(facts) {
+    const list = document.createElement('dl');
+    for (const [label, value] of facts) list.append(textNode('dt', label), textNode('dd', value ?? 'Unavailable'));
+    return list;
+  }
+
   function updateHealth(status, generatedAt) {
     const statuses = status.source_health || status.sources || [];
     for (const source of statuses) {
@@ -204,22 +254,25 @@
       details.open = source.status !== 'successful' || source.freshness === 'stale';
       const state = {failed: 'Latest collection failed', successful: 'Latest collection succeeded', partial: 'Partial coverage'};
       details.append(textNode('summary', `${source.issuer} · ${state[source.status] || 'Collection status unavailable'}`));
-      const list = document.createElement('dl');
-      const facts = [
-        ['Scope', source.record_kind === 'building_permit' ? 'Building permits' : 'Reported issuer scope'],
+      details.append(factList([
         ['Latest official issue', source.latest_official_record_date], ['Freshness', source.freshness],
         ['Last attempt', source.last_attempt_at], ['Last success', source.last_successful_refresh],
+      ]));
+      element('sources').append(details);
+
+      const coverage = document.createElement('details');
+      coverage.className = 'source-status';
+      coverage.append(textNode('summary', source.issuer), factList([
+        ['Scope', source.record_kind === 'building_permit' ? 'Building permits' : 'Reported issuer scope'],
         ['Retained records', source.retained_count],
         ...(['Boulder City', 'Lyon County'].includes(source.issuer) ? [
           ['First day covered', source.coverage_start], ['Last day covered', source.coverage_end],
         ] : []),
-        ['Coverage', source.limitation]
-      ];
-      for (const [label, value] of facts) list.append(textNode('dt', label), textNode('dd', value ?? 'Unavailable'));
-      details.append(list);
+        ['Coverage', source.limitation],
+      ]));
       const url = httpUrl(source.source_url);
-      if (url) details.append(evidenceLink(url.href, 'Source information'));
-      element('sources').append(details);
+      if (url) coverage.append(evidenceLink(url.href, 'Source information'));
+      element('source-coverage').append(coverage);
     }
     const changed = status.generated_at !== generatedAt && generatedAt;
     element('health').textContent = `${changed ? 'Permit and health snapshots have different timestamps. ' : ''}Health snapshot ${status.generated_at || 'unavailable'}.`;
@@ -238,6 +291,8 @@
   element('period').addEventListener('input', filterPeriod);
   element('show-all').addEventListener('click', () => {
     for (const id of ['search', 'issuer', 'type', 'period', 'start', 'end']) element(id).value = '';
+    element('sort').value = 'newest';
+    element('custom-dates').open = false;
     geography.clear();
     render(true);
   });
@@ -255,7 +310,14 @@
     const data = dataResult.value;
     const status = statusResult.value;
     if (status) updateHealth(status, data?.generated_at);
-    else element('health').textContent = 'The source-health snapshot could not be loaded.';
+    else {
+      element('health').textContent = 'The source-health snapshot could not be loaded.';
+      element('source-coverage').textContent = 'The source-coverage snapshot could not be loaded.';
+    }
+    const observed = new Date(data?.generated_at || '');
+    const time = element('updated');
+    time.textContent = Number.isNaN(observed.getTime()) ? 'Unavailable' : snapshotTime.format(observed);
+    if (!Number.isNaN(observed.getTime())) time.setAttribute('datetime', data.generated_at);
     if (!Array.isArray(data?.permits)) {
       element('published').textContent = 'Published permit count unavailable.';
       element('count').textContent = 'The published permit data could not be loaded.';
@@ -267,7 +329,7 @@
     const dates = permits.map(record => record.issue_date).sort();
     publishedStart = dates[0] || '';
     publishedEnd = dates[dates.length - 1] || '';
-    element('published').textContent = `${permits.length.toLocaleString()} published issued permits · Snapshot ${data.generated_at || 'date unavailable'}`;
+    element('published').textContent = permits.length.toLocaleString() + ' published issued permits';
     if (data.permits.length !== permits.length) element('published').textContent += ` · ${(data.permits.length - permits.length).toLocaleString()} other published records outside issued-permit scope`;
     element('show-all').disabled = false;
     geography.setRecords(permits);
