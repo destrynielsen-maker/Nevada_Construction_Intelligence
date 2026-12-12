@@ -11,7 +11,7 @@ INDEX = "https://carsoncity.granicus.com/ViewPublisher.php?view_id=1"
 EXPORT = "carson-city-planning"
 STAGES = {
     "extension_approved": "Tentative map extension approved",
-    "docket_reviewed": "Final map docketed; Board outcome unverified",
+    "docket_reviewed": "Final map docketed. Board outcome unverified.",
     "hearing_scheduled": "Hearing scheduled in reviewed agenda",
 }
 FIELDS = ("key", "case_key", "project_key", "record_kind", "issuer", "case_id", "project_name", "meeting_date",
