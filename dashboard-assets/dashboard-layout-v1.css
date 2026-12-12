@@ -1,0 +1,96 @@
+.permit-dashboard { margin: 0; font-size: 16px; line-height: 1.45; }
+.permit-dashboard h2 { margin: 0; font-size: 1.125rem; }
+.permit-dashboard p { margin: .375rem 0; }
+.permit-dashboard :is(.record-context, .label) { color: var(--muted); }
+.permit-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .25rem .75rem;
+  padding: .625rem max(.75rem, calc((100% - 1456px) / 2));
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+}
+.permit-heading h1 { margin: 0; font-size: clamp(1.125rem, 3vw, 1.5rem); line-height: 1.2; }
+.permit-heading p { margin: .125rem 0 0; font-size: .875rem; }
+.permit-heading .appearance-control { display: flex; align-items: center; gap: .5rem; min-width: 0; font-size: .875rem; }
+.permit-dashboard main { max-width: 1480px; margin: auto; padding: .75rem; }
+.permit-dashboard .panel {
+  padding: .75rem;
+  margin: 0 0 .625rem;
+  border: 1px solid var(--line);
+  border-radius: .625rem;
+  background: var(--panel);
+}
+.permit-dashboard .record-filters {
+  display: grid;
+  grid-template-columns: minmax(10rem, 1.55fr) repeat(6, minmax(0, 1fr));
+  gap: .375rem .5rem;
+}
+.record-filters > label { min-width: 0; font-size: .875rem; font-weight: 600; }
+.record-filters :is(input, select) { width: 100%; font-weight: 400; }
+.filter-actions { display: flex; justify-content: space-between; align-items: start; gap: .375rem; margin-top: .375rem; }
+.filter-actions summary { display: list-item; min-height: 44px; padding-block: .625rem; cursor: pointer; }
+.filter-actions .permit-toolbar { gap: .375rem; }
+.filter-actions > div { flex-wrap: nowrap; }
+.filter-actions details > div { padding-bottom: .375rem; }
+.inventory-line, .evidence-summary { font-size: .875rem; }
+.permit-dashboard .inventory-line { margin: .375rem 0; }
+.record-metrics {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) minmax(11.75rem, 1.7fr);
+  gap: .375rem;
+}
+.record-metrics .card { padding: .375rem .625rem; border-radius: .5rem; background: var(--alternate); }
+.record-metrics .value { font-size: 1.25rem; font-weight: 650; }
+.record-metrics .label { font-size: .8rem; }
+.result-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .75rem; }
+.result-heading p { margin: 0; font-size: .875rem; }
+.results-panel .permit-pager { margin: .375rem 0; }
+.scroll { overflow-x: auto; }
+#permit-results :is(th, td) { padding: .375rem .5rem; border-block-end: 1px solid var(--line); vertical-align: top; }
+#permit-results td { font-size: .9375rem; }
+#permit-results a { display: inline-flex; align-items: center; min-height: 44px; }
+#permit-results .record-context { font-size: .8rem; }
+.dashboard-secondary { display: grid; gap: .375rem; }
+.dashboard-secondary > details { min-width: 0; border: 1px solid var(--line); border-radius: .5rem; background: var(--panel); }
+.dashboard-secondary > details > summary { min-height: 44px; cursor: pointer; padding: .625rem .75rem; font-weight: 650; }
+.dashboard-secondary > details[open] { padding: 0 .75rem .75rem; }
+.dashboard-secondary > details[open] > summary { margin-inline: -.75rem; border-bottom: 1px solid var(--line); margin-bottom: .5rem; }
+.dashboard-secondary nav { display: flex; flex-wrap: wrap; gap: .25rem .75rem; }
+.dashboard-secondary nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.source-status { margin: .375rem 0; }
+.source-status summary { cursor: pointer; min-height: 44px; padding-block: .625rem; }
+.source-status dl { display: grid; grid-template-columns: minmax(7rem, max-content) minmax(0, 1fr); gap: .25rem .625rem; margin: .375rem 0; }
+.source-status dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 70rem) {
+  .permit-dashboard .record-filters { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .record-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 46rem) {
+  .permit-dashboard .record-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .record-filters > label[for="search"] { grid-column: 1 / -1; }
+  .filter-actions { flex-wrap: wrap-reverse; }
+  .filter-actions > details[open] { flex-basis: 100%; }
+  .record-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .record-metrics .card { padding: .25rem .375rem; }
+  .record-metrics .value { font-size: 1rem; }
+  .record-metrics .valuation-card { grid-column: span 3; }
+  #permit-results td { padding: .25rem 0; border: 0; }
+  #permit-results td[data-label="Record"] > div { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .625rem; }
+}
+
+.planning-reader { margin: 0 0 .375rem; font-size: .875rem; }
+.planning-reader a { display: inline-flex; align-items: center; min-height: 44px; }
+.record-metrics:has(#other-type-card[hidden]) {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(11.75rem, 1.7fr);
+}
+#permit-results :is(th:nth-child(6), td[data-label="Issued"], td[data-label="Valuation"]) { white-space: nowrap; }
+@media (max-width: 70rem) {
+  .record-metrics:has(#other-type-card[hidden]) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 46rem) {
+  .record-metrics:has(#other-type-card[hidden]) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .record-metrics:has(#other-type-card[hidden]) .valuation-card { grid-column: 1 / -1; }
+}
