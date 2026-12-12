@@ -18,12 +18,13 @@ def epoch(value):
     return int(datetime.fromisoformat(value).timestamp() * 1000)
 
 
-def feature(oid, identifier, issued, work="SFR - Production", status="Active - Issued"):
+def feature(oid, identifier, issued, work="SFR - Production", status="Active - Issued",
+            permit_type="BLDG - Dwelling"):
     return {
         "OBJECTID": oid,
         "CASENUMBER": identifier,
         "ISSUEDATE": epoch(issued),
-        "CASETYPE": "BLDG - Dwelling",
+        "CASETYPE": permit_type,
         "CASEWORKCLASS": work,
         "STATUS": status,
         "PROJECTNAME": None,
@@ -64,7 +65,9 @@ class HendersonTests(unittest.TestCase):
 
         for work, status in [
             ("Guest House", "Active - Issued"),
-            ("Townhouse - Production", "Active - Issued"),
+            ("SFR - Standard Plan", "Active - Issued"),
+            ("Production - Apartment", "Active - Issued"),
+            ("Production- Condo Unit", "Active - Issued"),
             ("SFR - Model", "Active - Issued"),
             ("Attached - Production", "Active - Issued"),
             ("Addition", "Active - Issued"),
@@ -75,6 +78,34 @@ class HendersonTests(unittest.TestCase):
                 query.side_effect = [{"count": 1}, {"features": [{"attributes": bad}]}]
                 with self.assertRaisesRegex(RuntimeError, "outside the configured source scope"):
                     collect.pull(HENDERSON, start, end, local_calendar)
+
+    @patch("collect.arcgis")
+    def test_new_residential_classes_require_exact_official_pairs(self, query):
+        homes = [
+            feature(9, "BSFD2026408839", "2026-11-30T00:00:00+00:00", "Townhouse - Production"),
+            feature(10, "BMFD2023266094", "2026-10-06T00:00:00+00:00", "Production - Apartment",
+                    permit_type="BLDG - Multi-Fam Residential"),
+        ]
+        query.side_effect = [{"count": 2}, {"features": [{"attributes": row} for row in homes]}, {"count": 2}]
+        start, end = date(2026, 10, 1), date(2026, 11, 30)
+        timezone = collect.source_timezone(HENDERSON)
+        items = collect.pull(HENDERSON, start, end, timezone)
+        self.assertEqual({
+            row["permit_id"]: (row["issued_date"], row["classification"], row["units"])
+            for row in items.values()
+        }, {
+            "BSFD2026408839": ("2026-11-30", "MULTIFAMILY", None),
+            "BMFD2023266094": ("2026-10-06", "MULTIFAMILY", None),
+        })
+        for row in [
+            {**homes[0], "CASETYPE": "BLDG - Multi-Fam Residential"},
+            {**homes[1], "CASETYPE": "BLDG - Dwelling"},
+            {**homes[1], "CASEWORKCLASS": "Apartment - Model"},
+        ]:
+            with self.subTest(work=row["CASEWORKCLASS"], permit_type=row["CASETYPE"]):
+                query.side_effect = [{"count": 1}, {"features": [{"attributes": row}]}]
+                with self.assertRaisesRegex(RuntimeError, "outside the configured source scope"):
+                    collect.pull(HENDERSON, start, end, timezone)
 
     def test_retained_las_vegas_and_henderson_history_and_identity(self):
         primary = {key: value for key, value in CONFIG.items() if key != "additional_sources"}

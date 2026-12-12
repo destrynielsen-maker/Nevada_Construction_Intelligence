@@ -134,6 +134,7 @@ def configured_fields(config):
         config.get("classification_field"),
         *config.get("fields", {}).values(),
         *config.get("filter_values", {}),
+        *config.get("filter_pair", {}).get("fields", []),
         *config.get("include_patterns", {}),
         *config.get("exclude_patterns", {}),
         *config.get("address_parts", []),
@@ -177,6 +178,12 @@ def read_arcgis(config, start, end):
         filters = config.get("filter_values", {})
         if any(row[field] not in allowed for row in page for field, allowed in filters.items()):
             raise RuntimeError("ArcGIS returned a row outside the configured source scope")
+        pair = config.get("filter_pair")
+        if pair:
+            primary, secondary = pair["fields"]
+            allowed = pair["allowed"]
+            if any(row[secondary] not in allowed.get(row[primary], []) for row in page):
+                raise RuntimeError("ArcGIS returned a row outside the configured source scope")
         records.extend(page)
     oids = [row[oid_field] for row in records]
     if len(set(oids)) != count or any(oid is None for oid in oids):
