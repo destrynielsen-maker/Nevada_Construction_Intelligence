@@ -93,14 +93,17 @@
     </div>
     <div class="filter-summary permit-toolbar">
       <div>
+        <p id="published" role="status">Loading published totals…</p>
         <p id="count" role="status">Loading permits…</p>
         <p id="window" class="record-context"></p>
       </div>
+      <button id="show-all" type="button" disabled>Show all published permits</button>
       <button id="export" type="button" disabled>Export filtered CSV</button>
     </div>
+    <p class="record-context">Totals cover published issued permits from the listed sources. Planning activity is separate. View details opens all collected fields; official links open the government record, report, or dataset.</p>
     <div class="scroll">
       <table class="permit-results">
-        <thead><tr><th scope="col">Project or address</th><th scope="col">Issuer</th><th scope="col">Permit</th><th scope="col">Issued</th><th scope="col">Permit type</th><th scope="col">Official evidence</th></tr></thead>
+        <thead><tr><th scope="col">Project or address</th><th scope="col">Issuer</th><th scope="col">Permit / details</th><th scope="col">Issued</th><th scope="col">Permit type</th><th scope="col">Official source</th></tr></thead>
         <tbody id="records"></tbody>
       </table>
     </div>

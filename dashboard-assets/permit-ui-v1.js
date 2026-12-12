@@ -1,5 +1,7 @@
 (() => {
   const detailPrefix = '#permit/';
+  const sensitiveParameter = /^(?:(?:access|id|auth)[_-]?token|token|auth|authorization|api[_-]?key|session(?:[_-]?id)?|sid|signature|sig|x-amz-.+|x-goog-.+)$/i;
+  const sensitiveHash = /([?&](?:(?:access|id|auth)[_-]?token|token|auth|authorization|api[_-]?key|session(?:[_-]?id)?|sid|signature|sig)=)[^&]*/ig;
   const currency = new Intl.NumberFormat('en-US', {
     style: 'currency', currency: 'USD', maximumFractionDigits: 0
   });
@@ -21,7 +23,12 @@
     if (!value) return null;
     try {
       const url = new URL(value);
-      return ['https:', 'http:'].includes(url.protocol) ? url.href : null;
+      if (!['https:', 'http:'].includes(url.protocol) || url.username || url.password) return null;
+      // Temporary credentials are neither stable navigation nor displayable evidence.
+      if ([...url.searchParams.keys()].some(key => sensitiveParameter.test(key))) return null;
+      sensitiveHash.lastIndex = 0;
+      if (sensitiveHash.test(url.hash)) return null;
+      return url.href;
     } catch {
       return null;
     }
@@ -30,7 +37,7 @@
   function element(tag, className, content) {
     const node = document.createElement(tag);
     if (className) node.className = className;
-    if (content != null) node.textContent = content;
+    if (content != null) node.textContent = typeof content === 'string' ? redactText(content) : content;
     return node;
   }
 
@@ -53,14 +60,13 @@
       ['Units', record.units],
       ['Valuation', record.valuation == null || record.valuation === ''
         ? null : currency.format(record.valuation)],
-      ['Score', record.score],
+      ...(record.score == null ? [] : [['Score', record.score]]),
       ...(record.facts || [])
     ];
     const facts = element('dl', 'permit-detail-facts');
     for (const [label, value] of values) {
-      if (value == null || value === '') continue;
       const pair = element('div');
-      pair.append(element('dt', '', label), element('dd', '', String(value)));
+      pair.append(element('dt', '', label), element('dd', '', displayValue(value)));
       facts.append(pair);
     }
     body.append(facts);
@@ -78,9 +84,68 @@
     const evidence = externalUrl(record.evidenceUrl);
     const source = externalUrl(record.sourceUrl);
     const links = element('div', 'permit-detail-links');
-    if (evidence) links.append(externalLink('Official permit evidence', evidence));
-    if (source && source !== evidence) links.append(externalLink('Source information', source));
+    if (evidence) links.append(externalLink(record.evidenceLabel || 'Open official record', evidence));
+    if (source && source !== evidence) links.append(externalLink(record.sourceLabel || 'Open source information', source));
     if (links.childElementCount) body.append(links);
+    if (record.linkNote) body.append(element('p', '', record.linkNote));
+    if (!links.childElementCount && !record.linkNote) {
+      body.append(element('p', '', 'A stable official record link was not provided in the published data.'));
+    }
+
+    appendCollectedFields(body, record.collectedRecord);
+  }
+
+  function appendCollectedFields(body, record) {
+    if (record && typeof record === 'object') {
+      const collected = element('details', 'permit-collected-fields');
+      const entries = Object.entries(record);
+      collected.append(element('summary', '', `All collected permit fields (${entries.length})`));
+      collected.append(element('p', '', 'Every field in this published record is included below. Missing values are shown as Not reported; temporary access credentials are redacted.'));
+      const list = element('dl', 'permit-detail-facts');
+      list.style.display = 'block';
+      for (const [name, value] of entries) {
+        const pair = element('div');
+        pair.style.marginBlock = '.75rem';
+        const field = element('dd', '', displayValue(value, name));
+        field.style.whiteSpace = 'pre-wrap';
+        field.style.overflowWrap = 'anywhere';
+        pair.append(element('dt', '', name), field);
+        list.append(pair);
+      }
+      collected.append(list);
+      body.append(collected);
+    }
+  }
+
+  function redactText(value) {
+    return value.replace(/https?:\/\/[^\s<>"']+/gi, candidate => {
+      try {
+        const url = new URL(candidate);
+        let changed = Boolean(url.username || url.password);
+        url.username = '';
+        url.password = '';
+        for (const key of [...url.searchParams.keys()]) {
+          if (sensitiveParameter.test(key)) { url.searchParams.delete(key); changed = true; }
+        }
+        sensitiveHash.lastIndex = 0;
+        url.hash = url.hash.replace(sensitiveHash, (_match, prefix) => { changed = true; return prefix + '[redacted]'; });
+        return changed ? url.href + ' [temporary access credentials redacted]' : candidate;
+      } catch { return candidate; }
+    });
+  }
+
+  function publicValue(value, name = '') {
+    if (sensitiveParameter.test(name) && value != null && value !== '') return '[redacted credential]';
+    if (typeof value === 'string') return redactText(value);
+    if (Array.isArray(value)) return value.map(item => publicValue(item));
+    if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, publicValue(item, key)]));
+    return value;
+  }
+
+  function displayValue(value, name) {
+    if (value == null || value === '') return 'Not reported';
+    const safe = publicValue(value, name);
+    return typeof safe === 'object' ? JSON.stringify(safe, null, 2) : String(safe);
   }
 
   function installDetails(getRecord) {
@@ -110,7 +175,7 @@
 
       const record = getRecord(key);
       body.replaceChildren();
-      title.textContent = record?.title || 'Permit details';
+      title.textContent = redactText(record?.title || 'Permit details');
       if (record) {
         renderRecord(body, record);
       } else {
@@ -137,6 +202,7 @@
     });
     window.addEventListener('hashchange', syncDetail);
     syncDetail();
+    return syncDetail;
   }
 
   function csvCell(value) {
@@ -159,5 +225,5 @@
     window.setTimeout(() => URL.revokeObjectURL(href), 60_000);
   }
 
-  window.PermitUI = Object.freeze({detailHref, installDetails, downloadCsv});
+  window.PermitUI = Object.freeze({detailHref, installDetails, downloadCsv, appendCollectedFields, safeExternalUrl: externalUrl});
 })();
