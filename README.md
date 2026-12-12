@@ -10,6 +10,8 @@ Boulder City coverage uses the two latest consecutive reports from the city's [m
 
 Lyon County covers explicit new detached construction and production repeat permits from the county's two latest consecutive [monthly issued registers](https://www.lyon-county.org/639/Building-Permit-Summary). It checks every numbered row and links each published permit to the exact report page. The county reports omit a grand total and some work types are clipped, so the collector leaves unclassified work outside the issued feed. County records remain separate from independent city issuers.
 
+The [Reno planning view](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/reno-planning.html) collects City of Reno planning and engineering applications from the public project map. Each case keeps its official submitted date and link. The map is partial. For example, the City newsletters list LDC27-00051 and LDC27-00058 outside the verified map snapshot. Search dates, the latest verified submission, and collection status are available in the [planning JSON](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/data/reno-planning.json). City application cases are excluded from issued permit exports and RSS.
+
 - [Dashboard](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/)
 - [Permit JSON](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/data/permits.json)
 - [Permit CSV](https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/data/permits.csv)

@@ -107,6 +107,50 @@ jobs:
           PY
       - name: Verify official control and reconcile output
         run: python collect.py --acceptance --data "$RUNNER_TEMP/permit-data" --public "$RUNNER_TEMP/permit-public"
+      - name: Verify City of Reno planning source, replay and export parity
+        if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'collector/reno-planning-public'
+        run: |
+          python - <<'PY'
+          from datetime import date
+          from pathlib import Path
+          import csv
+          import os
+          from reno_planning import collect_cases, run
+          from collect import load_json
+
+          start, end = date(2026, 9, 13), date(2026, 12, 11)
+          first = collect_cases(start, end, page_size=5)
+          assert first == collect_cases(start, end, page_size=9)
+          rows, source_count, _ = first
+          expected = {
+              "PAR27-00005", "LDC27-00040", "LDC27-00042", "PAR27-00006", "BLA27-00005",
+              "BLA27-00006", "LDC27-00044", "PAR27-00007", "LDC27-00050", "LDC27-00054",
+              "LDC27-00055", "LDC27-00059", "LDC27-00060", "PAR27-00008", "LDC27-00061",
+              "LDC27-00064", "PAR27-00009", "PAR27-00010",
+          }
+          assert source_count == 21 and {row["case_id"] for row in rows.values()} == expected
+          controls = {row["case_id"]: row["submitted_date"] for row in rows.values()}
+          assert controls["LDC27-00050"] == "2026-11-09" and controls["LDC27-00055"] == "2026-11-23"
+          assert controls["PAR27-00010"] == "2026-12-09"
+          for lo, hi, expected_count in [(date(2026, 11, 9), date(2026, 11, 15), 1),
+                                          (date(2026, 11, 23), date(2026, 11, 29), 9)]:
+              window, count, _ = collect_cases(lo, hi, page_size=3)
+              assert count == expected_count
+              assert window == {key: row for key, row in rows.items()
+                                if lo.isoformat() <= row["submitted_date"] <= hi.isoformat()}
+          scratch = Path(os.environ["RUNNER_TEMP"])
+          health = run(scratch / "reno-data", scratch / "reno-public", end, acceptance=True)
+          output = scratch / "reno-public" / "data"
+          with (output / "reno-planning.csv").open(encoding="utf-8", newline="") as csv_file:
+              exported = {row["case_id"]: row["submitted_date"] for row in csv.DictReader(csv_file)}
+          records = load_json(output / "reno-planning.json", {})["records"]
+          assert len(records) == 18 and exported == controls
+          assert all(row["record_kind"] == "planning_case" for row in records)
+          assert health["scope"] == "partial" and health["retained_count"] == 18
+          issued = load_json(scratch / "permit-public" / "data" / "permits.json", {})["permits"]
+          assert expected.isdisjoint(row["permit_id"] for row in issued)
+          print("Verified 21 public features, 18 City case IDs, two submission windows and JSON/CSV parity.")
+          PY
 
   publish:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -133,13 +177,15 @@ jobs:
           --no-deps --require-hashes --force-reinstall -r requirements-elko.txt
       - name: Collect official permits
         run: python collect.py
+      - name: Collect City of Reno planning applications separately
+        run: python reno_planning.py
       - name: Persist retained records and source health
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add -- data/permits.json data/source-health.json
+          git add -- data/permits.json data/source-health.json data/reno-planning.json
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'Update retained permit records'
+          git commit -m 'Update retained permit and planning records'
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
@@ -185,3 +231,6 @@ jobs:
               output.write('Source health\n\n')
               for source in payload['sources']:
                   output.write(f'- {source}\n')
+              planning = json.loads(Path('public/data/reno-planning.json').read_text(encoding='utf-8'))
+              output.write('\nCity of Reno planning source health\n\n')
+              output.write(f'- {planning["source_health"]}\n')
