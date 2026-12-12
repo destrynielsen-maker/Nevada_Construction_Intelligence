@@ -22,3 +22,9 @@ The [Reno planning view](https://destrynielsen-maker.github.io/Nevada_Constructi
 Read source health for the latest official issue date, last collection attempt, and last successful refresh. The dashboard shows issuer-level coverage. Stable identities use state, issuing jurisdiction, and the official permit number.
 
 Pull requests run read-only source checks. Production runs persist retained data and report collection failures without clearing history.
+
+## Carson City planning
+
+The separate Carson City planning export publishes selected reviewed [City meeting documents](https://carsoncity.granicus.com/ViewPublisher.php?view_id=1). Confirmed action dates are present when official records verify a vote. Docket entries carry the published meeting date and their review status. Proposed project sizes and lot counts describe the staff papers.
+
+Update the checked-in `data/carson-city-planning-intake.json` only with official case IDs, dated review, agenda, exact PDF page and document hash. The scheduled workflow republishes the reviewed intake between updates. Reno’s planning collection uses its existing separate source. Carson City’s historical issued archive remains outside the live issued collector.
