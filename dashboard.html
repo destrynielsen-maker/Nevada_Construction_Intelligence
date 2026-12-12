@@ -32,13 +32,15 @@
   .permit-results strong { display: inline-block; padding-block: .4rem; }
   @media (max-width: 46rem) {
     .filters.permit-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .filters label:first-child { grid-column: 1 / -1; }
+    .filters > label:first-child { grid-column: 1 / -1; }
     .permit-results td { padding: .2rem 0; border: 0; }
     .permit-results strong { padding-block: 0; }
   }
 </style>
 <link rel="stylesheet" href="assets/permit-ui-v1.css">
+<link rel="stylesheet" href="assets/permit-geography-v1.css">
 <script defer src="assets/permit-ui-v1.js"></script>
+<script defer src="assets/permit-geography-v1.js"></script>
 <script defer src="assets/issued-dashboard-v1.js"></script>
 </head>
 <body>
@@ -68,6 +70,8 @@
     <div class="filters permit-toolbar">
       <label>Find a permit <input id="search" type="search" placeholder="Number, project, address, or named firm"></label>
       <label>Issuer <select id="issuer"><option value="">All issuers</option></select></label>
+      <div id="county-filter"></div>
+      <div id="city-filter"></div>
       <label>Permit type <select id="type"><option value="">All types</option></select></label>
       <label>Issue period <select id="period">
         <option value="">All dates</option>

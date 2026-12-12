@@ -1,0 +1,61 @@
+.permit-geography {
+  display: grid;
+  gap: .2rem;
+  min-width: 0;
+  position: relative;
+  text-align: start;
+}
+
+.permit-geography-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .25rem;
+}
+
+.permit-geography-controls input,
+.permit-geography-clear {
+  min-width: 0;
+  min-height: 44px;
+  padding: .45rem .625rem;
+  color: var(--text, CanvasText);
+  background: var(--panel, Canvas);
+  border: 1px solid var(--control-edge, GrayText);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.permit-geography-controls input { width: 100%; }
+.permit-geography-clear { min-width: 44px; cursor: pointer; }
+.permit-geography [hidden] { display: none !important; }
+
+.permit-geography-popup {
+  position: absolute;
+  z-index: 5;
+  inset-block-start: calc(100% + .25rem);
+  inset-inline: 0;
+  max-height: min(16rem, 50vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  color: var(--text, CanvasText);
+  background: var(--panel, Canvas);
+  border: 1px solid var(--control-edge, GrayText);
+  border-radius: 8px;
+  box-shadow: 0 .25rem .5rem #0002;
+}
+
+.permit-geography [role='option'],
+.permit-geography-message {
+  display: grid;
+  align-content: center;
+  min-height: 44px;
+  padding: .4rem .625rem;
+  overflow-wrap: anywhere;
+}
+
+.permit-geography [role='option'] { cursor: pointer; }
+.permit-geography [aria-selected='true'] { font-weight: 600; }
+.permit-geography [role='option']:is(:hover, .is-active),
+.permit-geography-clear:hover {
+  color: var(--text, HighlightText);
+  background: var(--selected, Highlight);
+}
