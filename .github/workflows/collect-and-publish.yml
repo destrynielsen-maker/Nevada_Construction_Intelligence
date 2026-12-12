@@ -73,6 +73,38 @@ jobs:
           print("Reconciled 80 October and 65 November rows and all 31 verified Lyon County issue dates")
           sleep(10)
           PY
+      - name: Reconcile Henderson’s issued apartment buildings and production townhouses
+        if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'feat/henderson-townhouse-apartment'
+        run: |
+          python - <<'PY'
+          from datetime import date
+          from pathlib import Path
+          from collect import configured_sources, load_json, pull, source_timezone
+
+          config = next(source for source in configured_sources(load_json(Path("source.json"), {}))
+                        if source["issuer"] == "Henderson")
+          scope = {**config, "page_size": 61}
+          start, end = date(2026, 9, 13), date(2026, 12, 11)
+          first = pull(scope, start, end, source_timezone(config))
+          assert first == pull(config, start, end, source_timezone(config))
+          multi = {row["permit_id"]: row for row in first.values() if row["classification"] == "MULTIFAMILY"}
+          townhouses = {
+              "BSFD2026408838", "BSFD2026408839", "BSFD2026408836", "BSFD2026408833",
+              "BSFD2026408831", "BSFD2026408794", "BSFD2026406106", "BSFD2026406110",
+              "BSFD2026406098", "BSFD2026406096", "BSFD2026406102", "BSFD2026406111",
+              "BSFD2026391447", "BSFD2026391450", "BSFD2026391455", "BSFD2026391460",
+          }
+          apartments = {"BMFD2023266094", "BMFD2023266213", "BMFD2023266216", "BMFD2023266149"}
+          assert set(multi) == townhouses | apartments, sorted(multi)
+          assert all(row["source_status"] == "Active - Issued" and row["units"] is None for row in multi.values())
+          assert all(multi[number]["issue_date"] == "2026-10-06"
+                     and multi[number]["address"].startswith("2540 VIA CENTRO")
+                     and "Bldg" in multi[number]["description"] for number in apartments)
+          assert multi["BSFD2026408839"]["issue_date"] == "2026-11-30"
+          assert multi["BSFD2026408839"]["address"] == "121 ASHER FALLS DR"
+          assert max(multi[number]["issue_date"] for number in townhouses) == "2026-11-30"
+          print(f"Verified {len(townhouses)} townhouse and {len(apartments)} apartment-building IDs")
+          PY
       - name: Verify official control and reconcile output
         run: python collect.py --acceptance --data "$RUNNER_TEMP/permit-data" --public "$RUNNER_TEMP/permit-public"
 

@@ -51,21 +51,13 @@
       "date_field": "ISSUEDATE",
       "date_format": "epoch_ms_utc_date",
       "date_timezone": "America/Los_Angeles",
-      "where": "CASETYPE = 'BLDG - Dwelling' AND CASEWORKCLASS IN ('SFR - Production', 'SFR - Custom') AND STATUS = 'Active - Issued'",
+      "where": "STATUS = 'Active - Issued' AND ((CASETYPE = 'BLDG - Dwelling' AND CASEWORKCLASS IN ('SFR - Production', 'SFR - Custom', 'Townhouse - Production')) OR (CASETYPE = 'BLDG - Multi-Fam Residential' AND CASEWORKCLASS = 'Production - Apartment'))",
       "filter_values": {
-        "CASETYPE": [
-          "BLDG - Dwelling"
-        ],
-        "CASEWORKCLASS": [
-          "SFR - Production",
-          "SFR - Custom"
-        ],
         "STATUS": [
           "Active - Issued"
         ]
       },
       "page_size": 100,
-      "classification_fallback": "SINGLE_FAMILY",
       "fields": {
         "address": "MAIN_ADDRESS_LINE1",
         "project_name": "PROJECTNAME",
@@ -73,16 +65,38 @@
         "permit_type": "CASEWORKCLASS",
         "source_status": "STATUS"
       },
-      "scope": "City of Henderson active issued detached single-family production and custom dwelling permits. This rolling open-permit layer can omit closed permits. The explicit issue date is a date-only value encoded at UTC midnight. Additions, model homes, guest houses, attached and townhouse projects, and nonresidential permits are out of scope.",
+      "scope": "City of Henderson active issued detached production and custom homes, production townhouses, and production apartment buildings with explicit issue dates. This rolling open-permit layer can omit closed permits. The official date-only field is encoded at UTC midnight. Additions, accessory structures, guest houses, models, standard plans, generic attached dwellings, condo units and nonresidential work are outside the verified scope. The source does not establish dwelling unit counts for these cases.",
       "control": {
         "id": "BSFD2026408120",
         "date": "2026-12-03"
       },
       "excluded_ids": [
         "BSFD2026372771",
-        "BSFD2026408839",
         "BSFD2026404444"
-      ]
+      ],
+      "filter_pair": {
+        "fields": [
+          "CASETYPE",
+          "CASEWORKCLASS"
+        ],
+        "allowed": {
+          "BLDG - Dwelling": [
+            "SFR - Production",
+            "SFR - Custom",
+            "Townhouse - Production"
+          ],
+          "BLDG - Multi-Fam Residential": [
+            "Production - Apartment"
+          ]
+        }
+      },
+      "classification_field": "CASEWORKCLASS",
+      "classification_by_value": {
+        "SFR - Production": "SINGLE_FAMILY",
+        "SFR - Custom": "SINGLE_FAMILY",
+        "Townhouse - Production": "MULTIFAMILY",
+        "Production - Apartment": "MULTIFAMILY"
+      }
     },
     {
       "state": "NV",
