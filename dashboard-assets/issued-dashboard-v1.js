@@ -22,6 +22,11 @@
   let snapshotDay = '';
   let page = 1;
   let loaded = false;
+  const geography = PermitGeography.mount({
+    countyHost: element('county-filter'), cityHost: element('city-filter'),
+    getCounty: record => record.county, getCity: record => record.city, getState: record => record.state,
+    onChange: () => render(true),
+  });
 
   function textNode(tag, text, className) {
     const node = document.createElement(tag);
@@ -111,7 +116,7 @@
         record.contractor, record.description].join(' ').toLowerCase();
       return terms.every(term => searchable.includes(term)) && (!issuer || record.issuer === issuer)
         && (!type || permitType(record) === type) && (!start || start <= record.issue_date)
-        && (!end || record.issue_date <= end);
+        && (!end || record.issue_date <= end) && geography.matches(record);
     }).sort((first, second) => compare(first, second) || first.key.localeCompare(second.key));
 
     const pages = Math.max(1, Math.ceil(matched.length / pageSize));
@@ -219,6 +224,7 @@
     snapshotDay = data.generated_at?.slice(0, 10);
     permits = data.permits.filter(record => record.record_kind === 'building_permit'
       && record.stage === 'issued' && record.issued_flag === true && issuedDate.test(record.issue_date));
+    geography.setRecords(permits);
     const recordsByKey = new Map(permits.map(record => [record.key, record]));
     addChoices('issuer', [...sourceByIssuer.keys(), ...permits.map(record => record.issuer)]);
     addChoices('type', permits.map(permitType));
