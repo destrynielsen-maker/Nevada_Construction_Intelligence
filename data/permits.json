@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "state": "NV",
-  "generated_at": "2026-12-14T14:44:55+00:00",
+  "generated_at": "2026-12-14T22:42:10+00:00",
   "permits": [
     {
       "key": "NV:HENDERSON:BSFD2026409102",
@@ -29,7 +29,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026409102%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-13T14:41:53+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -58,7 +58,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026407761%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T14:41:51+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -87,7 +87,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2023248587%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-11T14:44:12+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -116,7 +116,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026409869%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-10T14:44:31+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -145,7 +145,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026409132%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-10T14:44:31+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -174,7 +174,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026409129%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-10T14:44:31+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -203,7 +203,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026409030%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-10T14:44:31+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -232,7 +232,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026409027%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-10T14:44:31+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -261,7 +261,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408904%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-06T14:41:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -290,7 +290,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408901%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-06T14:41:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -319,7 +319,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408853%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-06T14:41:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -348,7 +348,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408848%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-06T14:41:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -580,7 +580,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408656%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -609,7 +609,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408120%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -638,7 +638,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408118%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -667,7 +667,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026407633%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -696,7 +696,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026375275%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -783,7 +783,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026409320%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-06T14:41:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -957,7 +957,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026409110%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -1479,7 +1479,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408839%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -1508,7 +1508,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408838%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -1537,7 +1537,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408836%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -1566,7 +1566,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408833%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -1595,7 +1595,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408831%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -1624,7 +1624,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408794%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -1653,7 +1653,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026393915%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2030,7 +2030,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408719%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2059,7 +2059,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408716%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2088,7 +2088,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401398%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2523,7 +2523,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408713%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2552,7 +2552,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408709%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2581,7 +2581,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408631%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2610,7 +2610,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408627%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2639,7 +2639,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408614%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2668,7 +2668,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408610%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2697,7 +2697,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408266%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2726,7 +2726,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026407634%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2755,7 +2755,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026407631%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2958,7 +2958,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14517/November-2026#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -2987,7 +2987,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14517/November-2026#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3016,7 +3016,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14517/November-2026#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3045,7 +3045,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14517/November-2026#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3074,7 +3074,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14517/November-2026#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3248,7 +3248,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026408265%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3277,7 +3277,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026382746%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3306,7 +3306,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14517/November-2026#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3335,7 +3335,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14517/November-2026#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3364,7 +3364,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14517/November-2026#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3393,7 +3393,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14517/November-2026#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3480,7 +3480,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026407839%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3509,7 +3509,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026407696%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3538,7 +3538,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026407322%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3567,7 +3567,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406903%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3712,7 +3712,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406599%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3741,7 +3741,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404841%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3770,7 +3770,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026399281%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3886,7 +3886,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026407307%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3915,7 +3915,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026407300%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3944,7 +3944,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026407167%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -3973,7 +3973,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026407157%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -4002,7 +4002,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2025365128%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -4379,7 +4379,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401330%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -4408,7 +4408,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026386303%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -4437,7 +4437,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026407013%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -4466,7 +4466,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404893%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -4495,7 +4495,7 @@
       "source_name": "Elko County Building & Safety, Monthly Building Permits Issued",
       "source_url": "https://www.elkocountynv.net/Centers/Documents/Nov%20Report.pdf?t=202612011331070#page=3",
       "first_observed_at": "2026-12-08T16:48:30+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -4524,7 +4524,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406909%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -4611,7 +4611,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406642%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -4640,7 +4640,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406638%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -4930,7 +4930,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406791%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -4959,7 +4959,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406790%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -4988,7 +4988,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406703%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5017,7 +5017,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406677%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5046,7 +5046,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406592%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5075,7 +5075,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406589%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5104,7 +5104,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406587%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5133,7 +5133,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406364%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5162,7 +5162,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406362%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5191,7 +5191,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406361%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5220,7 +5220,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406360%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5249,7 +5249,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406357%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5278,7 +5278,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406352%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5307,7 +5307,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406349%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5336,7 +5336,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406347%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5365,7 +5365,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406307%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5394,7 +5394,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404999%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5423,7 +5423,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404892%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5452,7 +5452,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026403592%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5481,7 +5481,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401555%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5510,7 +5510,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406301%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5713,7 +5713,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406110%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5742,7 +5742,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406106%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5771,7 +5771,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406102%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5800,7 +5800,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406098%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5829,7 +5829,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406096%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5858,7 +5858,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405980%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5887,7 +5887,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405950%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5916,7 +5916,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -5945,7 +5945,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6090,7 +6090,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026406111%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6119,7 +6119,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6148,7 +6148,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6177,7 +6177,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6206,7 +6206,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6235,7 +6235,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6264,7 +6264,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6293,7 +6293,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6322,7 +6322,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026392759%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6351,7 +6351,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405964%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6380,7 +6380,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405866%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6409,7 +6409,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405673%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6438,7 +6438,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404895%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6467,7 +6467,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026403950%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6496,7 +6496,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401583%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6525,7 +6525,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026397714%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6554,7 +6554,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026391460%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6583,7 +6583,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026391455%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6612,7 +6612,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026391450%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6641,7 +6641,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026391447%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6670,7 +6670,7 @@
       "source_name": "Elko County Building & Safety, Monthly Building Permits Issued",
       "source_url": "https://www.elkocountynv.net/departments/Building%20%26%20Safety/2026/October%20Building%20Report%20for%202026.pdf?t=202611051216420#page=2",
       "first_observed_at": "2026-12-08T16:48:30+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6699,7 +6699,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405677%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6728,7 +6728,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405675%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6757,7 +6757,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405664%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6786,7 +6786,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405627%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6815,7 +6815,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405579%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6844,7 +6844,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401567%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6902,7 +6902,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405527%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -6931,7 +6931,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405526%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7105,7 +7105,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405455%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7134,7 +7134,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405122%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7163,7 +7163,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7192,7 +7192,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=2",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7569,7 +7569,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405370%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7598,7 +7598,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405257%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7627,7 +7627,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026386415%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7656,7 +7656,7 @@
       "source_name": "Elko County Building & Safety, Monthly Building Permits Issued",
       "source_url": "https://www.elkocountynv.net/departments/Building%20%26%20Safety/2026/October%20Building%20Report%20for%202026.pdf?t=202611051216420#page=3",
       "first_observed_at": "2026-12-08T16:48:30+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7685,7 +7685,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7801,7 +7801,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402445%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7830,7 +7830,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026399609%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7859,7 +7859,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026399608%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7888,7 +7888,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026396268%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7917,7 +7917,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026394832%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7946,7 +7946,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2025347389%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -7975,7 +7975,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8004,7 +8004,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8033,7 +8033,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405290%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8062,7 +8062,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405285%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8091,7 +8091,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405283%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8120,7 +8120,7 @@
       "source_name": "Elko County Building & Safety, Monthly Building Permits Issued",
       "source_url": "https://www.elkocountynv.net/departments/Building%20%26%20Safety/2026/October%20Building%20Report%20for%202026.pdf?t=202611051216420#page=3",
       "first_observed_at": "2026-12-08T16:48:30+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8149,7 +8149,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8178,7 +8178,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8207,7 +8207,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8236,7 +8236,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8265,7 +8265,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8294,7 +8294,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8323,7 +8323,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8352,7 +8352,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8381,7 +8381,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8468,7 +8468,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405208%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8497,7 +8497,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405201%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8526,7 +8526,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405182%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8555,7 +8555,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405119%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8584,7 +8584,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026405118%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8613,7 +8613,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404805%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8642,7 +8642,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404771%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8671,7 +8671,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404770%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8700,7 +8700,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404769%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8729,7 +8729,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404768%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8758,7 +8758,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404767%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8787,7 +8787,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402781%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8816,7 +8816,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026400872%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8845,7 +8845,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026400868%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8874,7 +8874,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026400867%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8903,7 +8903,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026400848%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -8961,7 +8961,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9106,7 +9106,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026403733%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9135,7 +9135,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402980%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9164,7 +9164,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9193,7 +9193,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9222,7 +9222,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9251,7 +9251,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9309,7 +9309,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026403989%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9338,7 +9338,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404593%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9367,7 +9367,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404591%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9396,7 +9396,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404588%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9541,7 +9541,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404203%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9570,7 +9570,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026404199%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9599,7 +9599,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9628,7 +9628,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9657,7 +9657,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9686,7 +9686,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9715,7 +9715,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9744,7 +9744,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9773,7 +9773,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9802,7 +9802,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9831,7 +9831,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9860,7 +9860,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9947,7 +9947,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026403458%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -9976,7 +9976,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026400875%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -10005,7 +10005,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -10034,7 +10034,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -10237,7 +10237,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026397379%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -10266,7 +10266,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1227",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -10411,7 +10411,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402448%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -10440,7 +10440,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402443%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -10469,7 +10469,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401714%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -10498,7 +10498,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026393497%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -10527,7 +10527,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BMFD2023266216%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -10556,7 +10556,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BMFD2023266213%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -10585,7 +10585,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BMFD2023266149%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -10614,7 +10614,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BMFD2023266094%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-12T00:17:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -11281,7 +11281,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026403629%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -11310,7 +11310,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026403626%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -11339,7 +11339,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026403405%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -11368,7 +11368,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -11397,7 +11397,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -11426,7 +11426,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -11455,7 +11455,7 @@
       "source_name": "Lyon County Building Department, Monthly Issued Building Permits",
       "source_url": "https://www.lyon-county.org/DocumentCenter/View/14491/October-2026-Permits#page=1",
       "first_observed_at": "2026-12-08T19:23:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -11484,7 +11484,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026403442%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -11513,7 +11513,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026403410%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -11716,7 +11716,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026403126%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -12702,7 +12702,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401585%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -12731,7 +12731,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401582%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13050,7 +13050,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402847%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13079,7 +13079,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402844%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13108,7 +13108,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402841%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13137,7 +13137,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402740%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13166,7 +13166,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402737%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13195,7 +13195,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402691%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13224,7 +13224,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402690%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13253,7 +13253,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402687%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13282,7 +13282,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402683%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13311,7 +13311,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402609%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13340,7 +13340,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401838%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13369,7 +13369,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401538%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13398,7 +13398,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402596%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13427,7 +13427,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402535%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13456,7 +13456,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402507%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13485,7 +13485,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402506%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -13514,7 +13514,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402410%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14065,7 +14065,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402310%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14094,7 +14094,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402298%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14123,7 +14123,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402218%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14152,7 +14152,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402212%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14181,7 +14181,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402196%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14210,7 +14210,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402193%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14239,7 +14239,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402119%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14268,7 +14268,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402113%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14297,7 +14297,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402111%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14326,7 +14326,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402110%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14558,7 +14558,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402217%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14587,7 +14587,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026402215%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14616,7 +14616,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401390%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -14645,7 +14645,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026400692%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -15689,7 +15689,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401928%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -15718,7 +15718,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401924%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -15747,7 +15747,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401921%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -15776,7 +15776,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401920%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -15805,7 +15805,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401882%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -15834,7 +15834,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401872%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -15863,7 +15863,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401871%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -15892,7 +15892,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401869%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -15921,7 +15921,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401868%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -15950,7 +15950,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401665%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -15979,7 +15979,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401657%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -16182,7 +16182,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401593%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -16211,7 +16211,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401392%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -16240,7 +16240,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401387%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -16269,7 +16269,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401385%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -16298,7 +16298,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401060%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -16327,7 +16327,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026401049%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -16356,7 +16356,7 @@
       "source_name": "City of Henderson GIS, Open Development Permits, Residential Permits",
       "source_url": "https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/1/query?f=pjson&where=CASENUMBER+%3D+%27BSFD2026400291%27&outFields=CASENUMBER%2CCASETYPE%2CCASEWORKCLASS%2CDESCRIPTION%2CISSUEDATE%2CMAIN_ADDRESS_LINE1%2COBJECTID%2CPROJECTNAME%2CSTATUS&returnGeometry=false",
       "first_observed_at": "2026-12-05T23:46:54+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -16385,7 +16385,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1226",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -16559,7 +16559,7 @@
       "source_name": "Elko County Building & Safety, Monthly Building Permits Issued",
       "source_url": "https://www.elkocountynv.net/September%20permits.pdf?t=202610021332590#page=3",
       "first_observed_at": "2026-12-08T16:48:30+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -17545,7 +17545,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1226",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -17690,7 +17690,7 @@
       "source_name": "Elko County Building & Safety, Monthly Building Permits Issued",
       "source_url": "https://www.elkocountynv.net/September%20permits.pdf?t=202610021332590#page=5",
       "first_observed_at": "2026-12-08T16:48:30+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -18357,7 +18357,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1226",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -18415,7 +18415,7 @@
       "source_name": "Elko County Building & Safety, Monthly Building Permits Issued",
       "source_url": "https://www.elkocountynv.net/September%20permits.pdf?t=202610021332590#page=2",
       "first_observed_at": "2026-12-08T16:48:30+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -18444,7 +18444,7 @@
       "source_name": "Elko County Building & Safety, Monthly Building Permits Issued",
       "source_url": "https://www.elkocountynv.net/September%20permits.pdf?t=202610021332590#page=4",
       "first_observed_at": "2026-12-08T16:48:30+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -18473,7 +18473,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1226",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -18502,7 +18502,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1226",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -18531,7 +18531,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1226",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -18560,7 +18560,7 @@
       "source_name": "Boulder City Building & Safety, Monthly Building Permit Register",
       "source_url": "https://www.bcnv.org/Archive.aspx?ADID=1226",
       "first_observed_at": "2026-12-08T17:10:07+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -18589,7 +18589,7 @@
       "source_name": "Elko County Building & Safety, Monthly Building Permits Issued",
       "source_url": "https://www.elkocountynv.net/departments/Building%20%26%20Safety/2026/August%20Report.pdf?t=202609021135020#page=6",
       "first_observed_at": "2026-12-08T16:48:30+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     },
     {
@@ -18618,7 +18618,7 @@
       "source_name": "Elko County Building & Safety, Monthly Building Permits Issued",
       "source_url": "https://www.elkocountynv.net/departments/Building%20%26%20Safety/2026/August%20Report.pdf?t=202609021135020#page=3",
       "first_observed_at": "2026-12-08T16:48:30+00:00",
-      "last_observed_at": "2026-12-14T14:44:55+00:00",
+      "last_observed_at": "2026-12-14T22:42:10+00:00",
       "revisions": []
     }
   ]
