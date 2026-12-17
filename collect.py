@@ -165,12 +165,16 @@ def read_arcgis(config, start, end):
         f" AND {date_field} < TIMESTAMP '{stop} 00:00:00'"
     )
     limit = config.get("page_size", 500)
+    fields = set(configured_fields(config))
+    if config.get("reviewed_situs"):
+        # Check the City application and parcel without changing historical evidence URLs.
+        fields.update(("APBLDGKEY", "PRCLID", "WORKTYPE"))
     count = arcgis(source, where=where, returnCountOnly="true")["count"]
     records = []
     for offset in range(0, count, limit):
         result = arcgis(
             source, where=where, returnGeometry="false",
-            outFields=",".join(configured_fields(config)),
+            outFields=",".join(sorted(fields)),
             orderByFields=f"{oid_field} ASC", resultOffset=offset, resultRecordCount=limit,
         )
         page = [feature["attributes"] for feature in result["features"]]
@@ -295,15 +299,33 @@ def pull(config, start, end, civil_timezone, records=None):
     if records is None:
         records = readers[config["adapter"]](config, start, end)
     accepted = {}
+    reviews = config.get("reviewed_situs", {})
+    confirmed = set()
     for raw, source in records:
         issued = official_date(raw[config["date_field"]], config, civil_timezone)
         if issued is None or not start <= issued <= end:
             continue
         normalized = normalize(config, source, raw, issued)
         key = normalized["key"]
+        if key in reviews:
+            review = reviews[key]
+            # Only a documented change of street number on the same legal lot
+            # may be reconciled. Require current evidence from the City itself.
+            if (raw["APBLDGKEY"] != review["application"] or raw["PRCLID"] != review["parcel"]
+                    or raw["WORKTYPE"] != "ProdHome" or raw["APTYPE"] != "SFDTract"
+                    or normalized["issue_date"] != review["issue_date"]
+                    or normalized["description"] != review["legal_description"]
+                    or normalized["address"] not in (review["previous"], review["current"])):
+                raise RuntimeError(f"Official rows disagree with the reviewed jobsite for {key}")
+            if normalized["address"] == review["current"]:
+                confirmed.add(key)
+            normalized["address"] = review["current"]
         if key in accepted and accepted[key] != normalized:
             raise RuntimeError(f"Conflicting official rows for {key}")
         accepted[key] = normalized
+    missing = sorted((reviews.keys() & accepted.keys()) - confirmed)
+    if missing:
+        raise RuntimeError(f"Missing City confirmation of reviewed addresses for {', '.join(missing)}")
     return accepted
 
 
