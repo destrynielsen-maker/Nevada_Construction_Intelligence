@@ -28,7 +28,33 @@
     "permit_type": "APTYPE",
     "valuation": "DECLVLTN"
   },
-  "scope": "City of Las Vegas production tract single-family permits with an explicit issue date. City GIS snapshots can repeat a permit ID. Conflicting current-status observations are left out; issuance uses the official issue date. Jobsite addresses use the street fields. Custom homes, nonresidential permits and trade-only work are outside this configuration.",
+  "scope": "City of Las Vegas production tract single-family permits with an explicit issue date. City GIS snapshots can repeat a permit ID. Conflicting current-status observations are left out. Jobsite addresses use the City street fields. For P26-01480 through P26-01482 the selected street numbers also match the reviewed County Assessor location addresses. Custom homes, nonresidential permits and trade-only work are outside this configuration.",
+  "reviewed_situs": {
+    "NV:LAS VEGAS:P26-01480": {
+      "application": 1582641,
+      "parcel": 12506821053,
+      "issue_date": "2026-09-24",
+      "legal_description": "AXEL AT SUNSTONE PHASE 2 PLAT BOOK 177 PAGE 10 LOT 165",
+      "previous": "9265 KENT FALLS PL",
+      "current": "9557 KENT FALLS PL"
+    },
+    "NV:LAS VEGAS:P26-01481": {
+      "application": 1582643,
+      "parcel": 12506821054,
+      "issue_date": "2026-09-24",
+      "legal_description": "AXEL AT SUNSTONE PHASE 2 PLAT BOOK 177 PAGE 10 LOT 166",
+      "previous": "9261 KENT FALLS PL",
+      "current": "9553 KENT FALLS PL"
+    },
+    "NV:LAS VEGAS:P26-01482": {
+      "application": 1582645,
+      "parcel": 12506821055,
+      "issue_date": "2026-09-24",
+      "legal_description": "AXEL AT SUNSTONE PHASE 2 PLAT BOOK 177 PAGE 10 LOT 167",
+      "previous": "9257 KENT FALLS PL",
+      "current": "9549 KENT FALLS PL"
+    }
+  },
   "control": {
     "id": "P26-01603",
     "date": "2026-11-27"
