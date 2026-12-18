@@ -107,6 +107,18 @@ jobs:
           PY
       - name: Verify official control and reconcile output
         run: python collect.py --acceptance --data "$RUNNER_TEMP/permit-data" --public "$RUNNER_TEMP/permit-public"
+      - name: Verify an isolated Pages archive with retained Reno planning
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from reno_planning import publish
+          publish(Path(os.environ["RUNNER_TEMP"]) / "permit-public",
+                  json.loads(Path("data/reno-planning.json").read_bytes()))
+          PY
+          tar --dereference --hard-dereference -cf "$RUNNER_TEMP/preview.tar" -C "$RUNNER_TEMP/permit-public" .
+          python verify_pages.py "$RUNNER_TEMP/preview.tar" "$RUNNER_TEMP/permit-public"
       - name: Verify City of Reno planning source, replay and export parity
         if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'collector/reno-planning-public'
         run: |
@@ -190,12 +202,49 @@ jobs:
           git rebase origin/main
           git push origin HEAD:main
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - name: Reject links and special files before packaging
+        run: |
+          test -d public
+          find public ! -type d ! -type f -print -quit > "$RUNNER_TEMP/pages-invalid"
+          test ! -s "$RUNNER_TEMP/pages-invalid"
+      - name: Upload Pages artifact
+        id: upload
+        uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: public
+      - name: Validate Pages upload ID
+        env:
+          UPLOADED_ID: ${{ steps.upload.outputs.artifact_id }}
+        run: '[[ "$UPLOADED_ID" =~ ^[1-9][0-9]*$ ]]'
+      - name: Probe the uploaded Pages artifact
+        id: probe
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ steps.upload.outputs.artifact_id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/pages-first
+      - name: Wait for artifact propagation
+        if: steps.probe.outcome == 'failure'
+        run: sleep 12
+      - name: Retry the lookup without repeating collection or deployment
+        if: steps.probe.outcome == 'failure'
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ steps.upload.outputs.artifact_id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/pages-retry
+      - name: Verify exact Pages archive
+        env:
+          ARCHIVE_DIR: ${{ steps.probe.outcome == 'success' && 'pages-first' || 'pages-retry' }}
+        run: |
+          python verify_pages.py "$RUNNER_TEMP/$ARCHIVE_DIR/artifact.tar" public
       - name: Deploy Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Verify exact assets on live Pages and report collection result
         env:
           PAGES_URL: ${{ steps.deployment.outputs.page_url }}
@@ -208,15 +257,18 @@ jobs:
           from urllib.request import Request, urlopen
 
           base = os.environ['PAGES_URL'].rstrip('/') + '/'
+          if base != 'https://destrynielsen-maker.github.io/Nevada_Construction_Intelligence/':
+              raise RuntimeError('Unexpected Pages deployment URL')
           paths = [p for p in Path('public').rglob('*') if p.is_file()]
           if not paths:
               raise RuntimeError('No generated site assets')
           for attempt in range(8):
               for path in list(paths):
                   target = base + path.relative_to('public').as_posix()
+                  target += f"?verify={os.environ['GITHUB_RUN_ID']}-{os.environ['GITHUB_RUN_ATTEMPT']}-{attempt}"
                   try:
                       with urlopen(Request(target, headers={'Cache-Control': 'no-cache'}), timeout=10) as response:
-                          if response.read() == path.read_bytes():
+                          if response.geturl() == target and response.read() == path.read_bytes():
                               paths.remove(path)
                   except OSError:
                       pass
